@@ -1,0 +1,159 @@
+{
+  "theorem1": {
+    "s_min_2": "0.4620981203732969",
+    "s_max_2": "0.5157067364635543",
+    "width_2": "0.05360861609025745",
+    "max_quad_err": "5.09789e-57",
+    "g0": "-0.01726208667658372",
+    "g1": "0.03502197771725785",
+    "var_mub2": "0.0001659347880301353",
+    "std_mub2": "0.01288156776289809",
+    "min_g_ratio_over_c2": "0.0511422317527"
+  },
+  "theorem2": {
+    "ln2": "0.6931471805599453",
+    "basis_3": "0.8239592165010823",
+    "K3": "0.02154609987754282",
+    "s_min_4": "0.9704060527839234",
+    "s_min_9": "1.6094379124341",
+    "t_table": [
+      {
+        "t": "0.005",
+        "s_min": "0.693153142609",
+        "diff": "5.962049379e-6",
+        "asym_pred": "6.057733087e-6",
+        "ratio_diff_over_asym": "0.9842047"
+      },
+      {
+        "t": "0.01",
+        "s_min": "0.693168090432",
+        "diff": "2.090987227e-5",
+        "asym_pred": "2.13428191e-5",
+        "ratio_diff_over_asym": "0.97971464"
+      },
+      {
+        "t": "0.02",
+        "s_min": "0.693219006678",
+        "diff": "7.182611771e-5",
+        "asym_pred": "7.381882337e-5",
+        "ratio_diff_over_asym": "0.97300545"
+      },
+      {
+        "t": "0.05",
+        "s_min": "0.693497576407",
+        "diff": "0.0003503958473",
+        "asym_pred": "0.0003659206949",
+        "ratio_diff_over_asym": "0.95757319"
+      },
+      {
+        "t": "0.1",
+        "s_min": "0.69424588464",
+        "diff": "0.00109870408",
+        "asym_pred": "0.001174871454",
+        "ratio_diff_over_asym": "0.93516961"
+      },
+      {
+        "t": "0.2",
+        "s_min": "0.696294677113",
+        "diff": "0.003147496553",
+        "asym_pred": "0.003544240516",
+        "ratio_diff_over_asym": "0.88805953"
+      },
+      {
+        "t": "0.3",
+        "s_min": "0.698487173775",
+        "diff": "0.005339993215",
+        "asym_pred": "0.006454047005",
+        "ratio_diff_over_asym": "0.82738679"
+      }
+    ]
+  },
+  "theorem4": {
+    "gamma": "0.5772156649015329",
+    "one_minus_gamma": "0.4227843350984671",
+    "N0_margin": "5460.925732",
+    "N1_margin": "1206.408246",
+    "finite_rows": [
+      {
+        "N": 3,
+        "H_N_minus_1": "0.83333333",
+        "mub_basis_lb": "0.82395922",
+        "mub_width_lb": "-0.0093741168",
+        "haar_max_opt": "1.048130",
+        "haar_min_opt": "0.505269",
+        "haar_width_opt": "0.542860",
+        "beats_mub_upper": false
+      },
+      {
+        "N": 5,
+        "H_N_minus_1": "1.2833333",
+        "mub_basis_lb": "1.3411983",
+        "mub_width_lb": "0.057864927",
+        "haar_max_opt": "1.549474",
+        "haar_min_opt": "0.850268",
+        "haar_width_opt": "0.699206",
+        "beats_mub_upper": false
+      },
+      {
+        "N": 7,
+        "H_N_minus_1": "1.5928571",
+        "mub_basis_lb": "1.7026714",
+        "mub_width_lb": "0.10981424",
+        "haar_max_opt": "1.837505",
+        "haar_min_opt": "1.193046",
+        "haar_width_opt": "0.644459",
+        "beats_mub_upper": false
+      },
+      {
+        "N": 11,
+        "H_N_minus_1": "2.0198773",
+        "mub_basis_lb": "2.1980707",
+        "mub_width_lb": "0.17819332",
+        "haar_max_opt": "2.263509",
+        "haar_min_opt": "1.636547",
+        "haar_width_opt": "0.626962",
+        "beats_mub_upper": false
+      },
+      {
+        "N": 13,
+        "H_N_minus_1": "2.1801338",
+        "mub_basis_lb": "2.3817387",
+        "mub_width_lb": "0.20160493",
+        "haar_max_opt": "2.411461",
+        "haar_min_opt": "1.799846",
+        "haar_width_opt": "0.611615",
+        "beats_mub_upper": false
+      },
+      {
+        "N": 17,
+        "H_N_minus_1": "2.4395525",
+        "mub_basis_lb": "2.6758126",
+        "mub_width_lb": "0.23626008",
+        "haar_max_opt": "2.658430",
+        "haar_min_opt": "2.092092",
+        "haar_width_opt": "0.566338",
+        "beats_mub_upper": true
+      },
+      {
+        "N": 23,
+        "H_N_minus_1": "2.7342915",
+        "mub_basis_lb": "3.0048486",
+        "mub_width_lb": "0.27055711",
+        "haar_max_opt": "2.922756",
+        "haar_min_opt": "2.449800",
+        "haar_width_opt": "0.472956",
+        "beats_mub_upper": true
+      },
+      {
+        "N": 29,
+        "H_N_minus_1": "2.9616538",
+        "mub_basis_lb": "3.2550526",
+        "mub_width_lb": "0.29339884",
+        "haar_max_opt": "3.137390",
+        "haar_min_opt": "2.704820",
+        "haar_width_opt": "0.432570",
+        "beats_mub_upper": true
+      }
+    ]
+  }
+}

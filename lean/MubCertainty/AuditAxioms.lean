@@ -1,0 +1,12 @@
+import MubCertainty.Main
+
+#print axioms MubCertainty.am_hm_three_identity
+#print axioms MubCertainty.am_hm_three_nonneg
+#print axioms MubCertainty.am_hm_three_eq_iff
+#print axioms MubCertainty.legendre_telescoping_num
+#print axioms MubCertainty.legendre_telescoping_den
+#print axioms MubCertainty.n2_variance_stability_constants
+#print axioms MubCertainty.mub3_unitary_and_unbiased
+#print axioms MubCertainty.n3_pair01_tight_frame_and_obstruction
+#print axioms MubCertainty.n3_pair12_tight_frame_and_obstruction
+#print axioms MubCertainty.theorem2_and_theorem4_rational_identities
