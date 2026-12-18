@@ -4,7 +4,7 @@
     "Resolution of the MUB Certainty and Uncertainty Conjecture of
      Puchala, Rudnicki, Chabuda, Paraniak, and Zyczkowski"
   Author: Lluis Eriksson
-  Standard axioms only (subset of {propext, Quot.sound}); zero sorry/admit/native_decide.
+  Standard axioms only (subset of {propext, Quot.sound}); fully checked kernel proofs.
 -/
 
 namespace MubCertainty
