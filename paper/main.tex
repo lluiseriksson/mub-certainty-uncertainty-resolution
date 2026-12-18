@@ -15,7 +15,7 @@
   linkcolor=blue!60!black,
   citecolor=blue!60!black,
   urlcolor=blue!60!black,
-  pdftitle={Resolution of the MUB Certainty and Uncertainty Conjecture of Puchala, Rudnicki, Chabuda, Paraniak, and Zyczkowski},
+  pdftitle={Refutation of the MUB Certainty and Uncertainty Conjecture of Puchala, Rudnicki, Chabuda, Paraniak, and Zyczkowski},
   pdfauthor={Lluis Eriksson}
 }
 
@@ -33,6 +33,7 @@
 \newcommand{\R}{\mathbb{R}}
 \newcommand{\Z}{\mathbb{Z}}
 \newcommand{\Q}{\mathbb{Q}}
+\newcommand{\F}{\mathbb{F}}
 \newcommand{\E}{\mathbb{E}}
 \newcommand{\Var}{\operatorname{Var}}
 \newcommand{\Tr}{\operatorname{Tr}}
@@ -46,7 +47,7 @@
 \newcommand{\bra}[1]{\langle #1|}
 \newcommand{\braket}[2]{\langle #1 | #2 \rangle}
 
-\title{Resolution of the MUB Certainty and Uncertainty Conjecture of Puchala, Rudnicki, Chabuda, Paraniak, and Zyczkowski}
+\title{Refutation of the MUB Certainty and Uncertainty Conjecture of Puchala, Rudnicki, Chabuda, Paraniak, and Zyczkowski}
 \author{Lluis Eriksson}
 \date{December 2026}
 
@@ -54,12 +55,13 @@
 \maketitle
 
 \begin{abstract}
-In 2015, Puchala, Rudnicki, Chabuda, Paraniak, and Zyczkowski (\emph{Phys.\ Rev.\ A} \textbf{92}, 032109) formulated two conjectures for collections $U = (U_0,\dots,U_N)$ of $L = N + 1$ orthonormal measurement bases in prime-power Hilbert space dimensions $N = p^k$: Conjecture~1 asserts that complete sets of mutually unbiased bases (MUBs) simultaneously maximize the lower bound $\Smin(U) = \min_{\ket{\psi}} \Sbar_U(\psi)$ (uncertainty relation) and minimize the upper bound $\Smax(U) = \max_{\ket{\psi}} \Sbar_U(\psi)$ (certainty relation) of the averaged Shannon measurement entropy $\Sbar_U(\psi) = \frac{1}{L}\sum_{m=0}^{N} H(U_m\ket{\psi})$, while Conjecture~2 asserts that complete MUBs minimize the Haar-averaged standard deviation $\Delta \Sbar(U) = \sqrt{\Var_{\psi}(\Sbar_U)}$.
-We completely resolve Conjecture~1 across its full dimensional landscape and establish Conjecture~2 in the qubit case $N = 2$:
-(i) For $N = 2$ ($L = 3$), we prove both halves of Conjecture~1, the resulting width bound $\Smax(U) - \Smin(U)$, and Conjecture~2, all with uniqueness of complete MUBs and explicit quantitative stability; in particular, $\Var_\psi(\Sbar_U) - \Var_\psi(\Sbar_{\MUB_2}) \ge \frac{1}{108}\sum_{0 \le a < b \le 2}(\hat{u}_a\cdot\hat{u}_b)^2$ via an exact closed-form rational Legendre expansion $c_m = -\frac{4m+1}{2m(m+1)(2m-1)(2m+1)}$ ($m \ge 1$).
+In 2015, Puchala, Rudnicki, Chabuda, Paraniak, and Zyczkowski (\emph{Phys.\ Rev.\ A} \textbf{92}, 032109) formulated two conjectures for collections $U = (U_0,\dots,U_N)$ of $L = N + 1$ orthonormal measurement bases in Hilbert space dimension $N$: Conjecture~1 asserts that for every prime power $N = p^k$, complete sets of mutually unbiased bases (MUBs) simultaneously maximize the lower bound $\Smin(U) = \min_{\ket{\psi}} \Sbar_U(\psi)$ (uncertainty relation) and minimize the upper bound $\Smax(U) = \max_{\ket{\psi}} \Sbar_U(\psi)$ (certainty relation) of the averaged Shannon measurement entropy $\Sbar_U(\psi) = \frac{1}{L}\sum_{m=0}^{N} H(U_m\ket{\psi})$, while Conjecture~2 asserts that complete MUBs minimize the Haar-averaged standard deviation $\Delta \Sbar(U) = \sqrt{\Var_{\psi}(\Sbar_U)}$.
+We refute Conjecture~1 as a universal statement across prime-power dimensions, prove both Conjecture~1 (including the associated width bound) and Conjecture~2 in the qubit case $N = 2$, and establish both low-dimensional and asymptotic high-dimensional counterexamples to Conjecture~1:
+(i) For $N = 2$ ($L = 3$), we prove both halves of Conjecture~1, the width bound $W(U) = \Smax(U) - \Smin(U)$, and Conjecture~2, all with uniqueness of complete MUBs and explicit quantitative stability in terms of $D(U) = \sum_{0 \le a < b \le 2} (\hat{u}_a\cdot\hat{u}_b)^2$: $\Smin(\MUB_2) - \Smin(U) \ge \frac{1}{9}D(U)$, $\Smax(U) - \Smax(\MUB_2) \ge \frac{1}{45}D(U)$, $W(U) - W(\MUB_2) \ge \frac{2}{15}D(U)$, and $\Var_\psi(\Sbar_U) - \Var_\psi(\Sbar_{\MUB_2}) \ge \frac{1}{108}D(U)$, the last via the closed-form rational Legendre expansion $c_m = -\frac{4m+1}{2m(m+1)(2m-1)(2m+1)}$ ($m \ge 1$).
 (ii) For $N = 3$ ($L = 4$), we refute the lower-bound half of Conjecture~1 analytically: after giving a self-contained proof that $\Smin(\MUB_3) = \ln 2$ with exactly $9$ isolated projective minimizers, we prove that the explicit one-parameter phase-rotated family $U^{(t)} = (I, F\,\mathrm{diag}(1,e^{it},e^{-it}), F P, F P^2)$ satisfies $\Smin(U^{(t)}) = \ln 2 + \frac{1}{48} t^2 \ln(1/t^2) + \frac{\ln 432 - 4}{96} t^2 + O(t^2/\ln(1/t^2)) > \ln 2$ as $t \to 0$.
-(iii) We establish a general singular-logarithm instability theorem showing that any complete set of MUBs in dimension $N \ge 3$ whose finite global minimizer set has flat nonzero measurement probabilities and strictly more than $N - 1$ zero entries per minimizer spanning $v^\perp$ fails to be even a local maximizer of $\Smin(U)$.
-(iv) For all dimensions $N \ge 2$ and every complete set of MUBs $U_{\MUB}$ (standard or non-standard), we prove $\Smax(U_{\MUB}) \ge \frac{N}{N+1}\ln N$ and $\Smax(U_{\MUB}) - \Smin(U_{\MUB}) \ge \frac{N}{N+1}\ln N - (H_N - 1) \to 1 - \gamma \approx 0.422784$, whereas $L = N+1$ independent Haar-random bases concentrate around $H_N - 1$ within $O((\ln N)^{3/2}/\sqrt{N})$. Using a $C^1$ truncated entropy and the spherical logarithmic Sobolev inequality, we certify unconditionally that non-MUB bases beat every complete set of MUBs on the upper bound $\Smax$ for every $N \ge 20{,}000$ and on the entropy width $\Smax - \Smin$ for every $N \ge 110{,}000$, refuting the upper-bound half of Conjecture~1 and the width conjecture in all sufficiently large prime-power dimensions.
+(iii) We prove a general singular-logarithm instability theorem showing that any complete set of $N+1$ MUBs in dimension $N \ge 3$ whose global minimizers all have flat nonzero outcome probabilities in each basis automatically has a finite minimizer set with strictly more than $N - 1$ zero entries spanning $v^\perp$, and fails to be even a local maximizer of $\Smin(U)$; combined with an explicit exact witness attaining $\Smin(\MUB_9) = \ln 5$, this also refutes the lower-bound half of Conjecture~1 unconditionally at $N = 9$.
+(iv) For every integer $N \ge 2$ and every complete set of MUBs $U_{\MUB}$ (standard or non-standard), we prove $\Smax(U_{\MUB}) \ge \frac{N}{N+1}\ln N$ and $W(U_{\MUB}) \ge \frac{N}{N+1}\ln N - (H_N - 1) \to 1 - \gamma \approx 0.422784$, whereas $L = N+1$ independent Haar-random bases concentrate around $H_N - 1$ within $34(\ln N)^{3/2}/\sqrt{N}$ with probability at least $1 - e^{-N}$. Using a $C^1$ truncated entropy spline and the spherical logarithmic Sobolev inequality, we certify unconditionally that non-MUB bases achieve strictly smaller $\Smax$ than every complete set of MUBs for every integer $N \ge 20{,}000$ and strictly smaller width $W$ for every integer $N \ge 110{,}000$, refuting the upper-bound half of Conjecture~1 and the width conjecture in all sufficiently large prime-power dimensions.
+Intermediate dimension-by-dimension questions (such as upper-bound optimality at $N = 3$, lower-bound optimality at $N = 4, 5$, and exact threshold dimensions below $20{,}000$) as well as Conjecture~2 for $N \ge 3$ remain outside the proved scope of the present work.
 \end{abstract}
 
 \section{Introduction}
@@ -75,7 +77,7 @@ p^{(m)}_j(\psi) \;:=\; \bigl|(U_m \ket{\psi})_j\bigr|^2,
 \qquad
 H(p) \;:=\; -\sum_{j=0}^{N-1} p_j \ln p_j,
 \end{equation}
-using natural logarithms throughout (with $0 \ln 0 := 0$; all inequalities scale identically under base-$2$ logarithms).
+using natural logarithms throughout (with $0 \ln 0 := 0$; changing to base-$2$ logarithms rescales entropies and standard deviations by $1/\ln 2$ and variances by $1/(\ln 2)^2$, leaving all qualitative optimality statements invariant).
 Associated with any $L$-tuple $U \in \mathcal{U}(N)^L$ are the extremal bounds, entropy width, and Haar variance over the complex projective space $\CP^{N-1}$:
 \begin{align}
 \Smin(U) &\;:=\; \min_{\ket{\psi} \in \CP^{N-1}} \Sbar_U(\psi),
@@ -101,70 +103,86 @@ For any choice of $L = N + 1$ orthonormal measurement bases $U = (U_0,\dots,U_N)
 
 \begin{conjecture}[Puchala, Rudnicki, Chabuda, Paraniak, and Zyczkowski {\cite[Sec.~VII, Conj.~2]{PRCPZ2015}}]
 \label{conj:prcpz2}
-For any choice of $L = N + 1$ orthonormal measurement bases $U = (U_0,\dots,U_N)$ in a prime-power dimension $N = p^k$, the standard deviation $\Delta\Sbar(U) = \sqrt{\Var_\psi(\Sbar_U)}$ averaged over all pure states $\ket{\psi} \in \CP^{N-1}$ is minimal if $U$ forms a complete set of mutually unbiased bases.
+In any dimension $N$ admitting a complete set of $L = N + 1$ mutually unbiased bases, the standard deviation $\Delta\Sbar(U) = \sqrt{\Var_\psi(\Sbar_U)}$ averaged over all pure states $\ket{\psi} \in \CP^{N-1}$ is minimal if the collection of $L = N + 1$ unitary matrices forms a complete set of mutually unbiased bases.
 \end{conjecture}
 
-A direct consequence highlighted in the abstract and introduction of \cite{PRCPZ2015} is the \emph{width conjecture}: that complete sets of MUBs minimize the difference $W(U) = \Smax(U) - \Smin(U)$ among all $(N+1)$-tuples of orthonormal bases in dimension $N = p^k$.
+While the abstract of \cite{PRCPZ2015} highlights upper-bound minimality for complete MUBs in prime-power dimensions $N = p^k$, the introduction of \cite{PRCPZ2015} explicitly formulates the direct consequence of Conjecture~\ref{conj:prcpz1} known as the \emph{width conjecture}: that for $N = p^k$, complete sets of MUBs minimize the difference $W(U) = \Smax(U) - \Smin(U)$ among all $(N+1)$-tuples of orthonormal bases.
+
+\subsection{Relation to Prior Work}
+\label{sec:prior_art}
+
+Tight state-independent entropic uncertainty relations for complete sets of MUBs have been studied extensively since Ivanovic \cite{Ivanovic1992}, Sanchez-Ruiz \cite{SanchezRuiz1995}, Harremoes and Topsoe \cite{HarremoesTopsoe2001}, and Wu, Yu, and Molmer \cite{WuYuMolmer2009}.
+In particular, Klappenecker and Rotteler \cite{KlappeneckerRotteler2005} established that complete sets of MUBs form complex projective $2$-designs, Brierley, Weigert, and Bengtsson \cite{BrierleyWeigert2009,BrierleyWeigertBengtsson2010} classified all MUBs up to unitary equivalence in dimensions $2$ through $5$, Dall'Arno \cite{DallArno2014} analyzed accessible information for $2$-designs and highlighted the relation between the qutrit complete MUB and an optimal SIC ensemble (\cite[Cor.~1]{DallArno2014}), and Riccardi, Macchiavello, and Maccone \cite{Riccardi2017} exhibited the $9$-state qutrit minimizer configuration (\cite[eqs.~(44) and (45)]{Riccardi2017}) alongside numerical tight bounds in dimensions $N = 4$ and $N = 5$ (\cite[Sec.~II]{Riccardi2017}).
+In the high-dimensional random-basis regime, entropy concentration and $\varepsilon$-net covering arguments on $\CP^{N-1}$ originate in Hayden, Leung, Shor, and Winter \cite[App.~B]{HaydenLeungShorWinter2004}, and asymptotic entropic uncertainty relations comparing random Haar bases with MUBs were developed by Adamczak, Latala, Puchala, and Zyczkowski \cite{Adamczak2016}.
+Sharp upper bounds on the variance of surprisal were also derived by Reeb and Wolf \cite[Thm.~8]{ReebWolf2015}, offering an alternative route to Lipschitz estimates alongside our $C^1$ spline construction.
+Against this background, our principal new contributions are: (i) explicit quantitative stability for all four qubit optimality statements (including the exact Legendre variance constant $1/108$); (ii) the analytic singular-logarithm perturbative refutation of Conjecture~\ref{conj:prcpz1}(a) at $N = 3$ with exact two-term expansion and constant $K_3 = (\ln 432 - 4)/96$; (iii) the general flat-minimizer instability criterion (with automatic finiteness, spanning, and zero-count surplus) together with an exact unconditional witness refuting Conjecture~\ref{conj:prcpz1}(a) at $N = 9$; and (iv) explicit non-asymptotic probability thresholds $N_0 = 20{,}000$ and $N_1 = 110{,}000$ refuting Conjecture~\ref{conj:prcpz1}(b) and the width conjecture for every sufficiently large prime-power dimension.
 
 \subsection{Summary of Main Results}
 \label{sec:summary}
 
-We show that the two-dimensional picture ($N = 2$) is a singular low-dimensional phenomenon and that Conjecture~\ref{conj:prcpz1} fails in both directions once $N \ge 3$.
+We logically refute Conjecture~\ref{conj:prcpz1} as a universal statement across prime-power dimensions, prove both Conjecture~\ref{conj:prcpz1} and Conjecture~\ref{conj:prcpz2} in dimension $N = 2$, and identify which higher-dimensional regimes are settled here versus left open.
 
 \begin{enumerate}[leftmargin=2em]
-\item \textbf{Complete positive resolution at $N = 2$ (Theorem~\ref{thm:n2}).}
+\item \textbf{Complete positive resolution at $N = 2$ with explicit stability (Theorem~\ref{thm:n2}).}
 For $N = 2$ and $L = 3$, both halves of Conjecture~\ref{conj:prcpz1}, the width conjecture, and Conjecture~\ref{conj:prcpz2} all hold unconditionally, with equality if and only if $U$ is a complete set of $3$ MUBs.
-The upper bound is proved via a six-line equiangular arithmetic-harmonic mean inequality; the variance conjecture is proved with the explicit stability bound
-\begin{equation}
-\Var_\psi(\Sbar_U) - \Var_\psi(\Sbar_{\MUB_2}) \;\ge\; \frac{1}{108}\sum_{0 \le a < b \le 2} (\hat{u}_a \cdot \hat{u}_b)^2
-\end{equation}
-via an exact closed-form rational Legendre expansion of binary entropy on the Bloch sphere.
+Writing $D(U) := \sum_{0 \le a < b \le 2} (\hat{u}_a \cdot \hat{u}_b)^2$ for the Bloch-axis orthogonality defect, we prove explicit quantitative stability for all four quantities:
+\begin{align*}
+\Smin(\MUB_2) - \Smin(U) &\;\ge\; \frac{1}{9} D(U),
+&
+\Smax(U) - \Smax(\MUB_2) &\;\ge\; \frac{1}{45} D(U), \\
+W(U) - W(\MUB_2) &\;\ge\; \frac{2}{15} D(U),
+&
+\Var_\psi(\Sbar_U) - \Var_\psi(\Sbar_{\MUB_2}) &\;\ge\; \frac{1}{108} D(U),
+\end{align*}
+the upper bound via a six-line equiangular arithmetic-harmonic mean argument and the variance bound via an exact closed-form rational Legendre expansion of binary entropy on the Bloch sphere.
 
 \item \textbf{Analytic refutation of the lower bound at $N = 3$ (Theorem~\ref{thm:n3}).}
-For the unique (up to unitary equivalence, permutations, and rephasings \cite{BrierleyWeigert2009}) complete set $\MUB_3$ of $L = 4$ MUBs in $\C^3$, we give a self-contained proof via the Harremoes-Topsoe quadratic entropy bound \cite{HarremoesTopsoe2001} that $\Smin(\MUB_3) = \ln 2$ is attained on an exact $9$-point set $\mathcal{M}_3 \subset \CP^2$, every state of which has one zero entry in all four bases simultaneously.
+For the unique (up to unitary equivalence, permutations, and rephasings \cite{BrierleyWeigert2009,BrierleyWeigertBengtsson2010}) complete set $\MUB_3$ of $L = 4$ MUBs in $\C^3$, we give a self-contained proof (including an elementary proof of the MUB reconstruction and purity identities) that $\Smin(\MUB_3) = \ln 2$ is attained on an exact $9$-point set $\mathcal{M}_3 \subset \CP^2$, every state of which has one zero entry in all four bases simultaneously.
 Perturbing a single basis by $D_t = \mathrm{diag}(1, e^{it}, e^{-it})$ produces $U^{(t)} = (I, F D_t, F P, F P^2)$ obeying
 \begin{equation}
 \Smin(U^{(t)}) \;=\; \ln 2 + \frac{1}{48}\, t^2 \ln\!\left(\frac{1}{t^2}\right) + \frac{\ln 432 - 4}{96}\, t^2 + O\!\left(\frac{t^2}{\ln(1/t^2)}\right) \qquad (t \to 0).
 \end{equation}
 Hence $\Smin(U^{(t)}) > \ln 2 = \Smin(\MUB_3)$ for all sufficiently small $t \neq 0$, refuting the lower-bound half of Conjecture~\ref{conj:prcpz1} at $N = 3$.
 
-\item \textbf{General singular-logarithm instability mechanism (Theorem~\ref{thm:instability}).}
-We prove that whenever a complete set of $L = N + 1$ MUBs in dimension $N \ge 3$ has a finite global minimizer set $\mathcal{M}(U)$ such that every $[v] \in \mathcal{M}(U)$ has flat nonzero outcome probabilities in each basis and strictly more than $N - 1$ zero entries spanning $v^\perp$, a generic smooth perturbation $U(\varepsilon)$ strictly increases $\Smin$ by $\Omega(\varepsilon^2 \ln(1/\varepsilon^2))$.
-In particular, MUBs are not even a local maximizer of $\Smin$ at $N = 3$, and the same flat-support necessity holds automatically in every odd dimension $N = 2k - 1$ attaining the Sanchez-Ruiz bound $\ln\frac{N+1}{2}$ (illustrated numerically at $N = 4$ and $N = 9$).
+\item \textbf{General flat-minimizer instability and unconditional refutation at $N = 9$ (Theorem~\ref{thm:instability} and Corollary~\ref{cor:sr}).}
+We prove that whenever a complete set of $L = N + 1$ MUBs in dimension $N \ge 3$ has the single property that every global minimizer $[v] \in \mathcal{M}(U)$ has flat nonzero outcome probabilities in each basis, then automatically $\mathcal{M}(U)$ is finite, the zero-outcome rows span $v^\perp$ with $\lambda_{\min}(B_v^\dagger B_v) \ge 1$, the total zero count satisfies $Z(v) > N - 1$, and a generic smooth perturbation $U(\varepsilon)$ strictly increases $\Smin$ by $\Omega(\varepsilon^2 \ln(1/\varepsilon^2))$.
+In every odd dimension $N = 2k - 1 \ge 3$, achieving the Sanchez-Ruiz bound $\ln k$ forces flatness on every global minimizer; exhibiting an exact witness over $\F_9$ attaining $\Smin(\MUB_9) = \ln 5$ therefore yields an unconditional refutation of Conjecture~\ref{conj:prcpz1}(a) at $N = 9$ as well.
 
 \item \textbf{Unconditional refutation of the upper bound and width conjectures for all large $N$ (Theorem~\ref{thm:asym}).}
-For every dimension $N \ge 2$ and every complete set of MUBs $U_{\MUB}$ (standard or non-standard),
+For every integer $N \ge 2$ and every complete set of MUBs $U_{\MUB}$ (standard or non-standard),
 \begin{equation}
 \Smax(U_{\MUB}) \;\ge\; \frac{N}{N+1}\ln N,
 \qquad
 W(U_{\MUB}) \;\ge\; \frac{N}{N+1}\ln N - (H_N - 1) \xrightarrow{N \to \infty} 1 - \gamma,
 \end{equation}
 where $H_N = \sum_{k=1}^N \frac{1}{k}$ and $\gamma = 0.5772156649\dots$ is the Euler-Mascheroni constant.
-By contrast, for $L = N + 1$ independent Haar-random orthonormal bases $U_{\Haar}$, spherical logarithmic Sobolev concentration of a $C^1$-smooth truncated entropy proves $\max_{\ket{\psi}}|\Sbar_{U_{\Haar}}(\psi) - (H_N - 1)| = O((\ln N)^{3/2}/\sqrt{N})$ with overwhelming probability, giving $W(U_{\Haar}) \to 0$.
-Explicit non-asymptotic bounds certified in exact rational-interval arithmetic prove the existence of $(N+1)$-tuples $U$ with $\Smax(U) < \Smax(U_{\MUB})$ for every integer $N \ge 20{,}000$ and with $W(U) < W(U_{\MUB})$ for every integer $N \ge 110{,}000$.
-Numerically, single random Haar draws already beat the MUB upper bound starting at $N = 17$.
+By contrast, for $L = N + 1$ independent Haar-random orthonormal bases $U_{\Haar}$, spherical logarithmic Sobolev concentration of a $C^1$-smooth truncated entropy spline proves $\max_{\ket{\psi}}|\Sbar_{U_{\Haar}}(\psi) - (H_N - 1)| \le 34(\ln N)^{3/2}/\sqrt{N}$ with probability at least $1 - e^{-N}$ for all $N \ge 3$, giving $W(U_{\Haar}) \to 0$.
+Explicit non-asymptotic bounds certified in exact rational-interval arithmetic prove the existence of $(N+1)$-tuples $U$ with $\Smax(U) < \Smax(U_{\MUB})$ for every integer $N \ge 20{,}000$ and with $W(U) < W(U_{\MUB})$ for every integer $N \ge 110{,}000$ (whenever a complete MUB exists in dimension $N$).
 \end{enumerate}
 
-Table~\ref{tab:overview} summarizes the complete resolution across dimensions and conjectures.
+Table~\ref{tab:overview} summarizes the exact scope established by our theorems and distinguishes proved results from remaining open questions.
 
 \begin{table}[t]
 \centering
-\caption{Complete resolution of Conjectures~\ref{conj:prcpz1} and \ref{conj:prcpz2} of Puchala et al.\ \cite{PRCPZ2015} for $L = N + 1$ bases.}
+\caption{Summary of proved results on Conjectures~\ref{conj:prcpz1} and \ref{conj:prcpz2} of Puchala et al.\ \cite{PRCPZ2015} for $L = N + 1$ bases. Universal Conjecture~\ref{conj:prcpz1} is refuted; intermediate dimensions not listed below and higher-dimensional Conjecture~\ref{conj:prcpz2} remain outside the proved scope of this work.}
 \label{tab:overview}
 \footnotesize
-\begin{tabular}{@{}lll>{\raggedright\arraybackslash}p{4.8cm}@{}}
+\begin{tabular}{@{}lll>{\raggedright\arraybackslash}p{4.0cm}@{}}
 \toprule
-Statement & Dimension & Verdict & Method / Certificate \\
+Statement & Proved Regime & Verdict & Method / Certificate \\
 \midrule
-Conj.~1(a): $\Smin(U) \le \Smin(\MUB)$ & $N = 2$ & \textbf{True} (unique) & Thm.~\ref{thm:n2}(a): basis-vector bound $\frac{2}{3}\ln 2$ \\
-Conj.~1(b): $\Smax(U) \ge \Smax(\MUB)$ & $N = 2$ & \textbf{True} (unique) & Thm.~\ref{thm:n2}(b): equiangular AM-HM bound \\
-Width: $W(U) \ge W(\MUB)$ & $N = 2$ & \textbf{True} (unique) & Thm.~\ref{thm:n2}(c): immediate from (a)+(b) \\
-Conj.~2: $\Delta\Sbar(U) \ge \Delta\Sbar(\MUB)$ & $N = 2$ & \textbf{True} (unique) & Thm.~\ref{thm:n2}(d): Legendre stability $\ge \frac{1}{108}\sum(\hat{u}_a\cdot\hat{u}_b)^2$ \\
+Conj.~1(a): $\Smin(U) \le \Smin(\MUB)$ & $N = 2$ & \textbf{True} (unique) & Thm.~\ref{thm:n2}(a): defect $\ge \frac{1}{9}D(U)$ \\
+Conj.~1(b): $\Smax(U) \ge \Smax(\MUB)$ & $N = 2$ & \textbf{True} (unique) & Thm.~\ref{thm:n2}(b): AM-HM, defect $\ge \frac{1}{45}D(U)$ \\
+Width: $W(U) \ge W(\MUB)$ & $N = 2$ & \textbf{True} (unique) & Thm.~\ref{thm:n2}(c): defect $\ge \frac{2}{15}D(U)$ \\
+Conj.~2: $\Delta\Sbar(U) \ge \Delta\Sbar(\MUB)$ & $N = 2$ & \textbf{True} (unique) & Thm.~\ref{thm:n2}(d): Legendre, $\Delta\Var \ge \frac{1}{108}D(U)$ \\
 \midrule
 Conj.~1(a): $\Smin(U) \le \Smin(\MUB)$ & $N = 3$ & \textbf{False} & Thm.~\ref{thm:n3}: $\ln 2 + \frac{1}{48}t^2\ln(1/t^2) + K_3 t^2$ \\
-Conj.~1(a): local opt. & Flat MUB ($N \ge 3$) & \textbf{False} & Thm.~\ref{thm:instability}: $+\Omega(\varepsilon^2\ln(1/\varepsilon^2))$ instability \\
-Conj.~1(b): $\Smax(U) \ge \Smax(\MUB)$ & $N \ge 20{,}000$ & \textbf{False} & Thm.~\ref{thm:asym}: $C^1$ spline + LSI (num.\ $N \ge 17$) \\
-Width: $W(U) \ge W(\MUB)$ & $N \ge 110{,}000$ & \textbf{False} & Thm.~\ref{thm:asym}: $W(\MUB) \ge 1-\gamma-o(1)$ vs.\ $W(U)\to 0$ \\
+Conj.~1(a): $\Smin(U) \le \Smin(\MUB)$ & $N = 9$ & \textbf{False} & Cor.~\ref{cor:sr}(b) + Thm.~\ref{thm:instability}: exact $\F_9$ witness \\
+Conj.~1(a): local opt. & Flat-min.\ MUB ($N \ge 3$) & \textbf{False} & Thm.~\ref{thm:instability}: $+\Omega(\varepsilon^2\ln(1/\varepsilon^2))$ instability \\
+Conj.~1(b): $\Smax(U) \ge \Smax(\MUB)$ & $N \ge 20{,}000$ (MUB) & \textbf{False} & Thm.~\ref{thm:asym}(b): $C^1$ spline + LSI \\
+Width: $W(U) \ge W(\MUB)$ & $N \ge 110{,}000$ (MUB) & \textbf{False} & Thm.~\ref{thm:asym}(c): $W(\MUB) \ge 1-\gamma-o(1)$ vs.\ $W(U)\to 0$ \\
+\midrule
+Conj.~2: $\Delta\Sbar(U) \ge \Delta\Sbar(\MUB)$ & $N \ge 3$ & Open here & Outside proved scope (see Sec.~\ref{sec:discussion}) \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -179,7 +197,8 @@ Every pure qubit state $\ket{\psi}\bra{\psi} = \frac{1}{2}(I + \vec{r}\cdot\vec{
 p^{(m)}_\pm(\vec{r}) \;=\; \frac{1 \pm \hat{u}_m \cdot \vec{r}}{2}.
 \end{equation}
 Defining $h_2(p) := -p\ln p - (1-p)\ln(1-p)$ and $f(t) := h_2\!\bigl(\frac{1+\sqrt{t}}{2}\bigr)$ for $t \in [0, 1]$, we have $\Sbar_U(\vec{r}) = \frac{1}{3}\sum_{m=0}^{2} f((\hat{u}_m\cdot\vec{r})^2)$.
-Note that $U$ is a complete set of $3$ MUBs if and only if $\hat{u}_a \cdot \hat{u}_b = 0$ for all $0 \le a < b \le 2$.
+Set the Bloch-axis orthogonality defect $D(U) := \sum_{0 \le a < b \le 2} (\hat{u}_a \cdot \hat{u}_b)^2 \in [0, 3]$.
+Note that $U$ is a complete set of $3$ MUBs if and only if $D(U) = 0$.
 
 \begin{lemma}[Exact Legendre expansion of qubit measurement entropy]
 \label{lem:legendre}
@@ -208,7 +227,7 @@ For $x \in (-1, 1)$, direct differentiation gives $g_0'(x) = -\frac{1}{2}\ln\fra
 \label{eq:g0_ode}
 (1 - x^2) g_0''(x) \;=\; -1.
 \end{equation}
-For any integer $m \ge 1$, the Legendre differential equation $\frac{d}{dx}[(1-x^2)P'_{2m}(x)] = -2m(2m+1)P_{2m}(x)$ and integration by parts on $[-1, 1]$ (where $g_0(\pm 1) = 0$ eliminates the boundary term) yield
+For any integer $m \ge 1$, the Legendre differential equation $\frac{d}{dx}[(1-x^2)P'_{2m}(x)] = -2m(2m+1)P_{2m}(x)$ and integration by parts on $[-1, 1]$ (valid as an improper integral, with $g_0(\pm 1) = 0$ eliminating the boundary term) yield
 \begin{equation*}
 \int_{-1}^{1} g_0(x) P_{2m}(x)\,dx
 \;=\; \frac{1}{2m(2m+1)} \int_{-1}^{1} g_0'(x)(1 - x^2) P'_{2m}(x)\,dx.
@@ -233,29 +252,41 @@ c_m \;=\; -\left(\frac{1}{(2m-1)(2m)} - \frac{1}{(2m+1)(2m+2)}\right)
 \end{equation}
 which establishes \eqref{eq:leg_series}.
 
-For \eqref{eq:P2m_d2}, summing the identity $(2k+1) P_k(x) = P'_{k+1}(x) - P'_{k-1}(x)$ gives $P'_n(x) = \sum_{k} (2k+1) P_k(x)$ over $0 \le k \le n-1$ with $k \equiv n - 1 \pmod 2$.
+For \eqref{eq:P2m_d2}, summing the identity $(2k+1) P_k(x) = P'_{k+1}(x) - P'_{k-1}(x)$ (with base case $P'_1 = P_0$) gives $P'_n(x) = \sum_{k} (2k+1) P_k(x)$ over $0 \le k \le n-1$ with $k \equiv n - 1 \pmod 2$.
 Differentiating a second time expresses $P''_n(x)$ as a linear combination of Legendre polynomials $P_j(x)$ with strictly nonnegative coefficients.
 Since $|P_j(x)| \le 1 = P_j(1)$ for all $x \in [-1, 1]$, the triangle inequality yields $|P''_n(x)| \le P''_n(1)$.
 Finally, evaluating $(1-x^2)P''_n - 2x P'_n + n(n+1)P_n = 0$ and its first derivative $(1-x^2)P'''_n - 4x P''_n + (n(n+1)-2)P'_n = 0$ at $x = 1$ gives $P'_n(1) = \frac{n(n+1)}{2}$ and $P''_n(1) = \frac{(n-1)n(n+1)(n+2)}{8}$, which for $n = 2m$ equals $\frac{1}{2}m(m+1)(2m-1)(2m+1)$.
 \end{proof}
 
-\begin{theorem}[Complete positive resolution of Conjectures~\ref{conj:prcpz1} and \ref{conj:prcpz2} at $N = 2$]
+\begin{theorem}[Complete positive resolution and explicit stability at $N = 2$]
 \label{thm:n2}
-Let $U = (U_0, U_1, U_2) \in \mathcal{U}(2)^3$ be any triple of orthonormal bases of $\C^2$ with Bloch axes $\hat{u}_0, \hat{u}_1, \hat{u}_2 \in S^2$. Then:
+Let $U = (U_0, U_1, U_2) \in \mathcal{U}(2)^3$ be any triple of orthonormal bases of $\C^2$ with Bloch axes $\hat{u}_0, \hat{u}_1, \hat{u}_2 \in S^2$ and defect $D(U) := \sum_{0 \le a < b \le 2} (\hat{u}_a\cdot\hat{u}_b)^2$. Then:
 \begin{enumerate}[label=(\alph*),leftmargin=2em]
 \item \textbf{Lower bound (Conjecture~\ref{conj:prcpz1}, uncertainty):}
-$\Smin(U) \le \frac{2}{3}\ln 2 = \Smin(\MUB_2)$, with equality if and only if $U$ is a complete set of $3$ MUBs.
+\begin{equation}
+\label{eq:n2_lb_stab}
+\Smin(\MUB_2) - \Smin(U) \;=\; \frac{2}{3}\ln 2 - \Smin(U) \;\ge\; \frac{1}{9} D(U) \;\ge\; 0,
+\end{equation}
+with equality if and only if $U$ is a complete set of $3$ MUBs.
 \item \textbf{Upper bound (Conjecture~\ref{conj:prcpz1}, certainty):}
-$\Smax(U) \ge h_2\!\bigl(\frac{1 + 1/\sqrt{3}}{2}\bigr) = \Smax(\MUB_2)$, with equality if and only if $U$ is a complete set of $3$ MUBs.
+\begin{equation}
+\label{eq:n2_ub_stab}
+\Smax(U) - \Smax(\MUB_2) \;=\; \Smax(U) - h_2\!\left(\frac{1 + 1/\sqrt{3}}{2}\right) \;\ge\; \frac{1}{45} D(U) \;\ge\; 0,
+\end{equation}
+with equality if and only if $U$ is a complete set of $3$ MUBs.
 \item \textbf{Entropy width:}
-$W(U) \ge h_2\!\bigl(\frac{1 + 1/\sqrt{3}}{2}\bigr) - \frac{2}{3}\ln 2 = W(\MUB_2)$, with equality if and only if $U$ is a complete set of $3$ MUBs.
+\begin{equation}
+\label{eq:n2_width_stab}
+W(U) - W(\MUB_2) \;\ge\; \frac{2}{15} D(U) \;\ge\; 0,
+\end{equation}
+with equality if and only if $U$ is a complete set of $3$ MUBs.
 \item \textbf{Haar variance (Conjecture~\ref{conj:prcpz2}):}
 With $w_m := c_m^2/(4m+1)$ and $g(c) := \sum_{m=1}^{\infty} w_m P_{2m}(c)$,
 \begin{equation}
 \label{eq:n2_var_stab}
 \Var_\psi(\Sbar_U) - \Var_\psi(\Sbar_{\MUB_2})
 \;=\; \frac{2}{9}\sum_{0 \le a < b \le 2} \bigl(g(\hat{u}_a\cdot\hat{u}_b) - g(0)\bigr)
-\;\ge\; \frac{1}{108}\sum_{0 \le a < b \le 2} (\hat{u}_a\cdot\hat{u}_b)^2
+\;\ge\; \frac{1}{108} D(U)
 \;\ge\; 0,
 \end{equation}
 with equality if and only if $U$ is a complete set of $3$ MUBs.
@@ -264,42 +295,67 @@ with equality if and only if $U$ is a complete set of $3$ MUBs.
 
 \begin{proof}
 Recall that $f(t) = h_2\bigl(\frac{1+\sqrt{t}}{2}\bigr) = \ln 2 - \frac{1}{2}\sum_{k=1}^{\infty} \frac{t^k}{k(2k-1)}$ is strictly decreasing and strictly concave on $[0, 1]$, with $f(0) = \ln 2$ and $f(1) = 0$.
+Moreover, $f(t) + \frac{1}{2}t = \ln 2 - \frac{1}{2}\sum_{k=2}^{\infty} \frac{t^k}{k(2k-1)}$ is decreasing on $[0, 1]$, which implies
+\begin{equation}
+\label{eq:f_slope_lb}
+f(x) - f(y) \;\ge\; \frac{1}{2}(y - x) \qquad \forall\, 0 \le x \le y \le 1.
+\end{equation}
 When $U$ is a complete set of $3$ MUBs, the axes $(\hat{u}_0, \hat{u}_1, \hat{u}_2)$ form an orthonormal basis of $\R^3$, so $t_m = (\hat{u}_m\cdot\vec{r})^2 \in [0, 1]$ satisfy $t_0 + t_1 + t_2 = 1$ for every $\vec{r} \in S^2$.
 By concavity of $f$, the minimum of $\frac{1}{3}\sum_{m=0}^2 f(t_m)$ over the simplex $\{t_0 + t_1 + t_2 = 1,\, t_m \ge 0\}$ is attained at vertices $(1, 0, 0)$ giving $\Smin(\MUB_2) = \frac{2}{3}\ln 2$, and the maximum is attained at $(1/3, 1/3, 1/3)$ giving $\Smax(\MUB_2) = f(1/3) = h_2\bigl(\frac{1 + 1/\sqrt{3}}{2}\bigr)$.
 
 \smallskip
 \noindent\textbf{Proof of (a).}
-Evaluating $\Sbar_U$ at $\vec{r} = \hat{u}_0$ yields $t_0 = 1$, $t_1 = (\hat{u}_0\cdot\hat{u}_1)^2$, and $t_2 = (\hat{u}_0\cdot\hat{u}_2)^2$, whence
+For each $a \in \{0, 1, 2\}$, evaluating $\Sbar_U$ at $\vec{r} = \hat{u}_a$ gives $t_a = 1$ and $t_b = (\hat{u}_a\cdot\hat{u}_b)^2$ for $b \neq a$.
+Applying \eqref{eq:f_slope_lb} with $x = 0$ and $y = t_b$ yields
 \begin{equation*}
-\Smin(U) \;\le\; \Sbar_U(\hat{u}_0) \;=\; \frac{1}{3}\bigl(0 + f(t_1) + f(t_2)\bigr) \;\le\; \frac{2}{3} f(0) \;=\; \frac{2}{3}\ln 2,
+\frac{2}{3}\ln 2 - \Smin(U)
+\;\ge\; \frac{2}{3}\ln 2 - \Sbar_U(\hat{u}_a)
+\;=\; \frac{1}{3}\sum_{b \neq a} \bigl(f(0) - f(t_b)\bigr)
+\;\ge\; \frac{1}{6}\sum_{b \neq a} (\hat{u}_a\cdot\hat{u}_b)^2.
 \end{equation*}
-with equality only if $\hat{u}_0\cdot\hat{u}_1 = \hat{u}_0\cdot\hat{u}_2 = 0$.
-Applying the same evaluation at $\vec{r} = \hat{u}_1$ forces $\hat{u}_1\cdot\hat{u}_2 = 0$, so equality holds if and only if $U$ is a complete set of $3$ MUBs.
+Averaging this inequality over $a \in \{0, 1, 2\}$ produces $\frac{2}{3}\ln 2 - \Smin(U) \ge \frac{1}{18} \cdot 2 D(U) = \frac{1}{9} D(U)$, proving \eqref{eq:n2_lb_stab} and the equality characterization $D(U) = 0$.
 
 \smallskip
 \noindent\textbf{Proof of (b).}
-Let $A \in \R^{3\times 3}$ be the matrix with rows $\hat{u}_0^T, \hat{u}_1^T, \hat{u}_2^T$.
-If $\det A = 0$, there exists a unit vector $\vec{r}_0 \in S^2$ orthogonal to all three axes, giving $\Smax(U) \ge \Sbar_U(\vec{r}_0) = \ln 2 > f(1/3)$.
-Assume now that $\det A \neq 0$, so the positive definite Gram matrix $G := A A^T$ has eigenvalues $\lambda_1, \lambda_2, \lambda_3 > 0$ with $\lambda_1 + \lambda_2 + \lambda_3 = \Tr(G) = \sum_{m=0}^2 \|\hat{u}_m\|_2^2 = 3$.
+Let $A \in \R^{3\times 3}$ be the matrix with rows $\hat{u}_0^T, \hat{u}_1^T, \hat{u}_2^T$, and let $G := A A^T$ be its Gram matrix.
+Since $G$ has unit diagonal entries and off-diagonal entries $\hat{u}_a\cdot\hat{u}_b$, its eigenvalues $\lambda_1, \lambda_2, \lambda_3 \ge 0$ satisfy $\lambda_1 + \lambda_2 + \lambda_3 = \Tr(G) = 3$ and $\sum_{j=1}^3 (\lambda_j - 1)^2 = \Tr((G - I_3)^2) = 2 D(U)$.
+If $\det A = 0$, there exists a unit vector $\vec{r}_0 \in S^2$ orthogonal to all three axes, giving
+\begin{equation*}
+\Smax(U) - f(1/3) \;\ge\; \ln 2 - f(1/3) \;\ge\; \frac{1}{6} \;>\; \frac{3}{45} \;\ge\; \frac{1}{45} D(U),
+\end{equation*}
+by \eqref{eq:f_slope_lb} and $D(U) \le 3$.
+Assume now that $\det A \neq 0$, so $\lambda_1, \lambda_2, \lambda_3 \in (0, 3)$.
 For each of the four sign vectors $\sigma \in \Sigma := \{(1, 1, 1)^T, (1, 1, -1)^T, (1, -1, 1)^T, (1, -1, -1)^T\}$, define the unit vector $\vec{r}_\sigma := A^{-1}\sigma / \|A^{-1}\sigma\|_2 \in S^2$.
 Since $(A\vec{r}_\sigma)_m = \sigma_m / \|A^{-1}\sigma\|_2$, all three squared overlaps are equal: $(\hat{u}_m\cdot\vec{r}_\sigma)^2 = \|A^{-1}\sigma\|_2^{-2}$ for $m = 0, 1, 2$.
 Because $\frac{1}{4}\sum_{\sigma \in \Sigma} \sigma \sigma^T = I_3$, averaging $\|A^{-1}\sigma\|_2^2 = \sigma^T G^{-1} \sigma$ over $\Sigma$ yields
 \begin{equation}
 \label{eq:amhm}
-\frac{1}{4}\sum_{\sigma \in \Sigma} \|A^{-1}\sigma\|_2^2
-\;=\; \Tr(G^{-1})
+T \;:=\; \Tr(G^{-1}) \;=\; \frac{1}{4}\sum_{\sigma \in \Sigma} \|A^{-1}\sigma\|_2^2
 \;=\; \sum_{j=1}^{3} \frac{1}{\lambda_j}
 \;\ge\; \frac{9}{\lambda_1 + \lambda_2 + \lambda_3}
 \;=\; 3,
 \end{equation}
-by the three-variable arithmetic-harmonic mean identity $(\lambda_1+\lambda_2+\lambda_3)(\lambda_1^{-1}+\lambda_2^{-1}+\lambda_3^{-1}) - 9 = \sum_{i<j}(\lambda_i-\lambda_j)^2/(\lambda_i\lambda_j) \ge 0$, with equality if and only if $\lambda_1 = \lambda_2 = \lambda_3 = 1$, i.e., $G = I_3$.
-Hence there exists $\sigma_* \in \Sigma$ with $\|A^{-1}\sigma_*\|_2^2 \ge 3$ (strictly $> 3$ unless $G = I_3$).
-Because $f$ is strictly decreasing on $[0, 1]$,
+by the arithmetic-harmonic mean identity $(\lambda_1+\lambda_2+\lambda_3)(\lambda_1^{-1}+\lambda_2^{-1}+\lambda_3^{-1}) - 9 = \sum_{i<j}(\lambda_i-\lambda_j)^2/(\lambda_i\lambda_j) \ge 0$.
+More sharply, since $\sum_{j=1}^3 \lambda_j = 3$ and $\lambda_j \in (0, 3)$,
 \begin{equation*}
-\Smax(U) \;\ge\; \Sbar_U(\vec{r}_{\sigma_*}) \;=\; f\!\left(\frac{1}{\|A^{-1}\sigma_*\|_2^2}\right) \;\ge\; f\!\left(\frac{1}{3}\right) \;=\; \Smax(\MUB_2),
+T - 3 \;=\; \sum_{j=1}^{3} \left(\frac{1}{\lambda_j} + \lambda_j - 2\right)
+\;=\; \sum_{j=1}^{3} \frac{(\lambda_j - 1)^2}{\lambda_j}
+\;\ge\; \frac{1}{3}\sum_{j=1}^{3} (\lambda_j - 1)^2
+\;=\; \frac{2}{3} D(U).
 \end{equation*}
-with equality if and only if $G = I_3$, i.e., $U$ is a complete set of $3$ MUBs.
-Part~(c) follows immediately by subtracting (a) from (b).
+Choose $\sigma_* \in \Sigma$ maximizing $\|A^{-1}\sigma\|_2^2$, so $\|A^{-1}\sigma_*\|_2^2 \ge T \ge 3$.
+Since $f$ is strictly decreasing and obeys \eqref{eq:f_slope_lb}, and $x \mapsto \frac{x}{6(3+x)}$ is increasing on $[0, \infty)$,
+\begin{equation*}
+\Smax(U) - f(1/3)
+\;\ge\; f(1/T) - f(1/3)
+\;\ge\; \frac{1}{2}\left(\frac{1}{3} - \frac{1}{T}\right)
+\;=\; \frac{T - 3}{6T}
+\;\ge\; \frac{D(U)}{27 + 6 D(U)}
+\;\ge\; \frac{1}{45} D(U),
+\end{equation*}
+using $D(U) \le 3$ in the last step.
+This proves \eqref{eq:n2_ub_stab}, with equality if and only if $D(U) = 0$.
+Adding \eqref{eq:n2_lb_stab} and \eqref{eq:n2_ub_stab} immediately gives \eqref{eq:n2_width_stab} (since $\frac{1}{9} + \frac{1}{45} = \frac{2}{15}$).
 
 \smallskip
 \noindent\textbf{Proof of (d).}
@@ -336,15 +392,15 @@ Multiplying by $w_m$ cancels one factor of $m(m+1)(2m-1)(2m+1)$ and produces the
 &\;=\; \frac{c^2}{8}\cdot\frac{1}{3\cdot 4}
 \;=\; \frac{c^2}{96}.
 \end{align*}
-Consequently, $g(c) - g(0) \ge (\frac{5}{96} - \frac{1}{96}) c^2 = \frac{1}{24} c^2$ for all $c \in [-1, 1]$, and multiplying by $\frac{2}{9}$ proves \eqref{eq:n2_var_stab}, with equality if and only if $\hat{u}_a\cdot\hat{u}_b = 0$ for all $a \neq b$.
+Consequently, $g(c) - g(0) \ge (\frac{5}{96} - \frac{1}{96}) c^2 = \frac{1}{24} c^2$ for all $c \in [-1, 1]$, and multiplying by $\frac{2}{9}$ proves \eqref{eq:n2_var_stab}, with equality if and only if $D(U) = 0$.
 \end{proof}
 
-Figure~\ref{fig:n2} illustrates the exact covariance excess $g(c) - g(0)$ together with the certified lower bound $\frac{1}{24}c^2$.
+Figure~\ref{fig:n2} illustrates the truncated Legendre series ($M = 150$) for $g(c) - g(0)$ together with the certified lower bound $\frac{1}{24}c^2$.
 
 \begin{figure}[t]
 \centering
 \includegraphics[width=\linewidth]{figures/fig1_n2_stability.pdf}
-\caption{Exact qubit ($N = 2$) covariance excess $g(c) - g(0)$ from Theorem~\ref{thm:n2}(d): (a) exact Legendre series vs.\ leading $m = 1$ term $\frac{5}{96}c^2$ and certified lower bound $\frac{1}{24}c^2$; (b) normalized ratio $(g(c)-g(0))/c^2$ bounded strictly above $1/24$ on $(0,1]$.}
+\caption{Qubit ($N = 2$) covariance excess $g(c) - g(0)$ from Theorem~\ref{thm:n2}(d): (a) Legendre series ($M = 150$ terms) vs.\ leading $m = 1$ term $\frac{5}{96}c^2$ and certified lower bound $\frac{1}{24}c^2$; (b) normalized ratio $(g(c)-g(0))/c^2$ bounded strictly above $1/24$ on $(0,1]$.}
 \label{fig:n2}
 \end{figure}
 
@@ -352,7 +408,7 @@ Figure~\ref{fig:n2} illustrates the exact covariance excess $g(c) - g(0)$ togeth
 \label{sec:n3}
 
 We now show that the lower-bound half of Conjecture~\ref{conj:prcpz1} fails at the very first dimension beyond qubits, $N = 3$ ($L = 4$).
-In $\C^3$, every complete set of $4$ MUBs is equivalent, up to a global unitary transformation, permutations, and phase redefinitions of basis vectors, to the standard Heisenberg-Weyl MUBs \cite{BrierleyWeigert2009}:
+In $\C^3$, every complete set of $4$ MUBs is equivalent, up to a global unitary transformation, permutations, and phase redefinitions of basis vectors, to the standard Heisenberg-Weyl MUBs \cite{BrierleyWeigert2009,BrierleyWeigertBengtsson2010}:
 \begin{equation}
 \label{eq:mub3}
 U_0 = I_3,
@@ -364,11 +420,19 @@ U_2 = F P,
 U_3 = F P^2,
 \end{equation}
 where $\omega = e^{2\pi i / 3}$, $F_{jk} = \frac{1}{\sqrt{3}}\omega^{jk}$ ($j, k \in \{0, 1, 2\}$), and $P = \mathrm{diag}(1, \omega^2, \omega^2)$ (so $P^2 = \mathrm{diag}(1, \omega, \omega)$).
-We first give a self-contained proof of the exact global minimum and complete minimizer classification for $\MUB_3 = (U_0, U_1, U_2, U_3)$ (cf.\ \cite{SanchezRuiz1995,HarremoesTopsoe2001,WuYuMolmer2009}).
+We first record the elementary Hilbert-Schmidt reconstruction and purity identities for arbitrary complete sets of MUBs (cf.\ \cite{Ivanovic1992,SanchezRuiz1995,KlappeneckerRotteler2005}) and deduce a self-contained proof of the exact global minimum and complete minimizer classification for $\MUB_3 = (U_0, U_1, U_2, U_3)$ (cf.\ \cite{HarremoesTopsoe2001,WuYuMolmer2009,DallArno2014,Riccardi2017}).
 
-\begin{lemma}[Quadratic bound on $\Delta_2$ and $N = 3$ minimizers]
+\begin{lemma}[Complete-MUB reconstruction, quadratic bound on $\Delta_2$, and $N = 3$ minimizers]
 \label{lem:ht3}
+\leavevmode
 \begin{enumerate}[label=(\alph*),leftmargin=2em]
+\item For any complete set $U = (U_0, \dots, U_N)$ of $L = N + 1$ MUBs in $\C^N$ with rank-one measurement projectors $\Pi_{m,j} := U_m^\dagger \ket{j}\bra{j} U_m$ and any pure state $\ket{\psi} \in \C^N$,
+\begin{equation}
+\label{eq:mub_recon}
+\sum_{m=0}^{N} \sum_{j=0}^{N-1} p^{(m)}_j(\psi)\,\Pi_{m,j} \;=\; I_N + \ket{\psi}\bra{\psi},
+\qquad
+\sum_{m=0}^{N} \sum_{j=0}^{N-1} p^{(m)}_j(\psi)^2 \;=\; 2.
+\end{equation}
 \item For every probability vector $p = (p_1, p_2, p_3) \in \Delta_2$,
 \begin{equation}
 \label{eq:ht2}
@@ -384,7 +448,22 @@ with equality if and only if $p$ is a permutation of $(1, 0, 0)$ or $(\frac{1}{2
 \end{lemma}
 
 \begin{proof}
-\textbf{Part (a).} Set $\Phi(p) := H(p) - 2\ln 2\cdot(1 - \sum_{j=1}^3 p_j^2) = \sum_{j=1}^3 \psi(p_j)$, where $\psi(t) := -t\ln t - (2\ln 2)(t - t^2)$.
+\textbf{Part (a).}
+Set $\tilde{\Pi}_{m,j} := \Pi_{m,j} - \frac{1}{N} I_N$ in the $(N^2 - 1)$-dimensional real Hilbert space $\mathrm{Herm}_0(N)$ of traceless Hermitian matrices with inner product $\langle X, Y\rangle_{\mathrm{HS}} = \Tr(X Y)$.
+For any $m \neq m'$ and any $j, k$, mutual unbiasedness gives $\Tr(\tilde{\Pi}_{m,j} \tilde{\Pi}_{m',k}) = \Tr(\Pi_{m,j}\Pi_{m',k}) - \frac{1}{N} = \frac{1}{N} - \frac{1}{N} = 0$.
+Hence the $N + 1$ subspaces $\mathcal{V}_m := \mathrm{span}_{\R}\{\tilde{\Pi}_{m,j} : 0 \le j \le N-1\}$, each of real dimension $N - 1$, are pairwise Hilbert-Schmidt orthogonal.
+Because $(N + 1)(N - 1) = N^2 - 1$, we have the orthogonal direct sum $\mathrm{Herm}_0(N) = \bigoplus_{m=0}^{N} \mathcal{V}_m$.
+For any $X \in \mathrm{Herm}_0(N)$, its orthogonal projection onto $\mathcal{V}_m$ is $\sum_{j=0}^{N-1} \Tr(\Pi_{m,j} X)\,\Pi_{m,j}$ (since $\sum_j \Tr(\Pi_{m,j} X) = \Tr(X) = 0$ and the $\Pi_{m,j}$ are pairwise orthogonal rank-one projectors), so
+\begin{equation*}
+X \;=\; \sum_{m=0}^{N} \sum_{j=0}^{N-1} \Tr(\Pi_{m,j} X)\,\Pi_{m,j},
+\qquad
+\Tr(X^2) \;=\; \sum_{m=0}^{N} \sum_{j=0}^{N-1} \Tr(\Pi_{m,j} X)^2.
+\end{equation*}
+Taking $X = \ket{\psi}\bra{\psi} - \frac{1}{N} I_N$ (for which $\Tr(\Pi_{m,j} X) = p^{(m)}_j(\psi) - \frac{1}{N}$ and $\Tr(X^2) = 1 - \frac{1}{N}$) yields $\ket{\psi}\bra{\psi} - \frac{1}{N}I_N = \sum_{m,j} p^{(m)}_j(\psi)\Pi_{m,j} - \frac{N+1}{N}I_N$ and $\sum_{m,j} (p^{(m)}_j(\psi) - \frac{1}{N})^2 = 1 - \frac{1}{N}$, which simplify directly to \eqref{eq:mub_recon}.
+
+\smallskip
+\noindent\textbf{Part (b).}
+Set $\Phi(p) := H(p) - 2\ln 2\cdot(1 - \sum_{j=1}^3 p_j^2) = \sum_{j=1}^3 \psi(p_j)$, where $\psi(t) := -t\ln t - (2\ln 2)(t - t^2)$.
 First consider the boundary $p = (x, 1-x, 0)$ ($x \in [0, 1]$), where $\varphi(x) := \Phi(x, 1-x, 0) = h_2(x) - (4\ln 2)\,x(1-x)$.
 We have $\varphi(0) = \varphi(1/2) = \varphi(1) = 0$, $\varphi(x) = \varphi(1-x)$, and $\varphi''(x) = -\frac{1}{x(1-x)} + 8\ln 2$.
 On $(0, 1/2)$, $x(1-x)$ increases strictly from $0$ to $1/4$, so $\varphi''(x)$ increases strictly from $-\infty$ to $8\ln 2 - 4 > 0$ and changes sign once.
@@ -405,9 +484,8 @@ for every $s \in (0, 1)$.
 By compactness of $\Delta_2$, $\Phi(p) \ge 0$ everywhere with equality solely at permutations of $(1, 0, 0)$ and $(\frac{1}{2}, \frac{1}{2}, 0)$.
 
 \smallskip
-\noindent\textbf{Part (b).}
-Because the $12$ MUB vectors form a complex projective $2$-design in $\C^3$, every unit vector $\ket{\psi} \in \C^3$ obeys the exact purity identity $\sum_{m=0}^{3}\sum_{j=0}^{2} p^{(m)}_j(\psi)^2 = 2$ \cite{Ivanovic1992,SanchezRuiz1995}.
-Summing \eqref{eq:ht2} over $m = 0, 1, 2, 3$ yields
+\noindent\textbf{Part (c).}
+Summing \eqref{eq:ht2} over $m = 0, 1, 2, 3$ and applying the purity identity \eqref{eq:mub_recon} yields
 \begin{equation*}
 \Sbar_{\MUB_3}(\psi) \;\ge\; \frac{2\ln 2}{4} \sum_{m=0}^{3} \left(1 - \sum_{j=0}^{2} p^{(m)}_j(\psi)^2\right) \;=\; \frac{\ln 2}{2}(4 - 2) \;=\; \ln 2.
 \end{equation*}
@@ -428,7 +506,8 @@ D_t := \mathrm{diag}(1, e^{it}, e^{-it}) = e^{it H_1},
 \quad
 H_1 := \mathrm{diag}(0, 1, -1).
 \end{equation}
-Observe that $U_0, U_2, U_3$ remain untouched and all pairs $(U_0, U_1^{(t)})$, $(U_0, U_2)$, $(U_0, U_3)$, $(U_2, U_3)$ remain mutually unbiased for every $t \in \R$; only the relative phase $D_t$ in $U_1^{(t)}$ breaks the simultaneous-zero geometry of $\mathcal{M}_3$.
+Observe that $U_0, U_2, U_3$ remain untouched and all pairs $(U_0, U_1^{(t)})$, $(U_0, U_2)$, $(U_0, U_3)$, $(U_2, U_3)$ remain mutually unbiased for every $t \in \R$.
+For sufficiently small nonzero $t$, the relative phase $D_t$ in $U_1^{(t)}$ breaks the simultaneous-zero geometry of all nine states in $\mathcal{M}_3$ (whereas special isolated values such as $t = 2\pi/3$ or $t = \pi$ can preserve zeros on subsets of $\mathcal{M}_3$).
 
 \begin{theorem}[Analytic refutation of Conjecture~\ref{conj:prcpz1}(a) at $N = 3$]
 \label{thm:n3}
@@ -455,21 +534,23 @@ We analyze $\Sbar_{U^{(t)}}(\psi)$ globally on $\CP^2$ in three steps.
 Fix any $[v] \in \mathcal{M}_3$, say $v = \frac{1}{\sqrt{2}}(\ket{j} - \omega^c\ket{k})$ with remaining index $r \in \{0, 1, 2\} \setminus \{j, k\}$, and choose the orthonormal basis $E = [e_1, e_2]$ of $v^\perp \subset \C^3$ given by $e_1 = \frac{1}{\sqrt{2}}(\ket{j} + \omega^c\ket{k})$ and $e_2 = \ket{r}$.
 In each basis $m \in \{0, 1, 2, 3\}$, let $\bra{b_m}$ be the unique row of $U_m^{(0)}$ annihilating $v$ ($\braket{b_m}{v} = 0$), and let $A \in \C^{4\times 3}$ be the matrix with rows $\bra{b_0}, \bra{b_1}, \bra{b_2}, \bra{b_3}$.
 Define the $4 \times 2$ matrix $B := A E$ and the first-order perturbation right-hand side $\beta \in \C^4$ with entries $\beta_m := -i \bra{b_m} H_m \ket{v}$, where $H_0 = H_2 = H_3 = 0$ and $H_1 = \mathrm{diag}(0, 1, -1)$.
-Exact algebraic evaluation over $\Q(\sqrt{3}, i)$ (verified symbolically for all $9$ states in \texttt{verify/\allowbreak verify\_zero\_float.py} and formalized for symmetry representatives in Lean~4) yields for every $[v] \in \mathcal{M}_3$:
+Because every nonzero probability of $v$ equals $\frac{1}{2}$, applying \eqref{eq:mub_recon} gives $\frac{1}{2}(4I_3 - \sum_{m=0}^3 \ket{b_m}\bra{b_m}) = I_3 + \ket{v}\bra{v}$, hence $A^\dagger A = 2(I_3 - \ket{v}\bra{v})$ and therefore
 \begin{equation}
 \label{eq:tight_frame}
 B^\dagger B \;=\; 2 I_2.
 \end{equation}
-Hence the least-squares problem $\min_{z \in \C^2} \|B z - \beta\|_2^2$ has the unique closed-form minimizer $z_* = \frac{1}{2} B^\dagger \beta$, with residual vector $\rho := B z_* - \beta \in \C^4$ satisfying $\rho \perp \mathrm{col}(B)$ and exact squared components $\alpha_m^2 := |\rho_m|^2$:
+Consequently, the least-squares problem $\min_{z \in \C^2} \|B z - \beta\|_2^2$ has the unique closed-form minimizer $z_* = \frac{1}{2} B^\dagger \beta$, with residual vector $\rho := B z_* - \beta \in \C^4$ satisfying $\rho \perp \mathrm{col}(B)$ and exact squared components $\alpha_m^2 := |\rho_m|^2$.
+To avoid introducing $\sqrt{2}$, the exact verification in \texttt{verify/\allowbreak verify\_zero\_float.py} (all $9$ states) and Lean~4 (symmetry representatives) evaluates the unnormalized vectors $\tilde{v} = \sqrt{2}\,v = \ket{j} - \omega^c\ket{k}$ and $\tilde{e}_1 = \sqrt{2}\,e_1 = \ket{j} + \omega^c\ket{k}$ strictly over $\Q(\sqrt{3}, i)$ (where $\tilde{B}^\dagger\tilde{B} = \mathrm{diag}(4, 2)$) and divides the resulting rational squared norms by $2$.
+Setting $d := (H_1)_{jj} - (H_1)_{kk} \in \{\pm 1, \pm 2\}$, only $\beta_1 = -i\bra{b_1}H_1\ket{v}$ is nonzero with $|\beta_1|^2 = d^2/6$, $w_* := E z_* = \frac{1}{2}\beta_1\ket{b_1}$, and mutual unbiasedness $|\braket{b_m}{b_1}|^2 = \frac{1}{3}$ ($m \neq 1$) yields:
 \begin{itemize}[leftmargin=2em]
-\item For the $6$ minimizers with $(j, k) \in \{(0, 1), (0, 2)\}$ and $c \in \{0, 1, 2\}$:
+\item For the $6$ minimizers with $(j, k) \in \{(0, 1), (0, 2)\}$ ($|d| = 1$) and $c \in \{0, 1, 2\}$:
 \begin{equation}
 \label{eq:c3_01}
 (\alpha_0^2, \alpha_1^2, \alpha_2^2, \alpha_3^2) \;=\; \left(\frac{1}{72},\; \frac{1}{24},\; \frac{1}{72},\; \frac{1}{72}\right),
 \qquad
 c_3(v) \;:=\; \sum_{m=0}^{3} \alpha_m^2 \;=\; \frac{1}{12}.
 \end{equation}
-\item For the $3$ minimizers with $(j, k) = (1, 2)$ and $c \in \{0, 1, 2\}$:
+\item For the $3$ minimizers with $(j, k) = (1, 2)$ ($|d| = 2$) and $c \in \{0, 1, 2\}$:
 \begin{equation}
 \label{eq:c3_12}
 (\alpha_0^2, \alpha_1^2, \alpha_2^2, \alpha_3^2) \;=\; \left(\frac{1}{18},\; \frac{1}{6},\; \frac{1}{18},\; \frac{1}{18}\right),
@@ -477,7 +558,7 @@ c_3(v) \;:=\; \sum_{m=0}^{3} \alpha_m^2 \;=\; \frac{1}{12}.
 c_3(v) \;:=\; \sum_{m=0}^{3} \alpha_m^2 \;=\; \frac{1}{3}.
 \end{equation}
 \end{itemize}
-Moreover, setting $w_* := E z_* \in v^\perp$, the first-order relative shift of the two nonzero probabilities in basis $m$ is $\delta_m^{(1)} := 2\,\mathrm{Re}\bigl(\braket{v}{u_{m,+}}\bra{u_{m,+}}(w_* + i H_m v)\bigr)$, and exact evaluation over $\Q(\sqrt{3}, i)$ gives
+Moreover, the first-order relative shift of the two nonzero probabilities in basis $m$ is $\delta_m^{(1)} := 2\,\mathrm{Re}\bigl(\braket{v}{u_{m,+}}\bra{u_{m,+}}(w_* + i H_m v)\bigr)$, and exact evaluation via the scaled $\Q(\sqrt{3}, i)$ representation yields
 \begin{equation}
 \label{eq:delta_sum}
 \sum_{m=0}^{3} \bigl(\delta_m^{(1)}\bigr)^2 \;=\;
@@ -488,16 +569,16 @@ Moreover, setting $w_* := E z_* \in v^\perp$, the first-order relative shift of 
 \end{equation}
 
 \smallskip
-\noindent\textbf{Step 2: Local singular-logarithm expansion inside a fixed ball $B([v], r_0)$.}
-For any small radius $r_0 > 0$, parametrize every $[\psi] \in B([v], r_0) \subset \CP^2$ uniquely (up to global phase) by $\ket{\psi} = \sqrt{1 - \|w\|_2^2}\,\ket{v} + \ket{w}$ with $w \in v^\perp$, $\|w\|_2 \le r_0$.
-In each basis $m \in \{0, 1, 2, 3\}$, let $q_m(w, t) := |\bra{b_m} e^{it H_m} \ket{\psi}|^2$ be the perturbed zero probability and $p_{m,\pm}(w, t)$ the two perturbed half probabilities (so $p_{m,+} + p_{m,-} = 1 - q_m$).
+\noindent\textbf{Step 2: Local singular-logarithm expansion inside a coordinate neighborhood.}
+For any small radius $r_0 \in (0, 1)$, let $U([v], r_0) := \{[\sqrt{1 - \|w\|_2^2}\,v + w] : w \in v^\perp,\, \|w\|_2 < r_0\}$ be the open projective neighborhood of Fubini-Study radius $\arcsin r_0$ around $[v]$, and $\overline{U([v], r_0)}$ its compact closure ($\|w\|_2 \le r_0$).
+In each basis $m \in \{0, 1, 2, 3\}$, let $q_m(w, t) := |\bra{b_m} e^{it H_m} \ket{\psi}|^2$ be the perturbed zero probability, $Q(w, t) := \sum_{m=0}^3 q_m(w, t)$, and $p_{m,\pm}(w, t)$ the two perturbed half probabilities (so $p_{m,+} + p_{m,-} = 1 - q_m$).
 Define $\delta_m(w, t) := \frac{p_{m,+}(w,t)}{1 - q_m(w,t)} - \frac{1}{2}$.
 The exact grouping identity of Shannon entropy gives
 \begin{equation}
 \label{eq:entropy_group}
 H(p_{m,+}, p_{m,-}, q_m) - \ln 2 \;=\; h_2(q_m) - q_m \ln 2 + (1 - q_m)\bigl(h_2(\tfrac{1}{2} + \delta_m) - \ln 2\bigr).
 \end{equation}
-By elementary calculus, for $q \in [0, 1/4]$ we have $h_2(q) = q\ln(1/q) + q + O(q^2)$ and $h_2(q) \ge q\ln(1/q) + q - q^2$; for $|\delta| \le 1/4$, since $h_2''(\frac{1}{2} + u) = -\frac{4}{1 - 4u^2} \in [-\frac{16}{3}, -4]$, we have
+For $q \in [0, 1/4]$ we have $h_2(q) = q\ln(1/q) + q + O(q^2)$ and $h_2(q) \ge q\ln(1/q) + q - q^2 \ge q\ln(1/q)$; for $|\delta| \le 1/4$, since $h_2''(\frac{1}{2} + u) = -\frac{4}{1 - 4u^2} \in [-\frac{16}{3}, -4]$, integrating twice yields
 \begin{equation}
 \label{eq:h2_quad}
 -\frac{8}{3}\delta^2 \;\le\; h_2\!\left(\frac{1}{2} + \delta\right) - \ln 2 \;\le\; -2\delta^2,
@@ -517,16 +598,18 @@ Writing $w = E(t z_* + \tilde{z})$, orthogonality $\rho \perp \mathrm{col}(B)$ a
 \label{eq:pythag}
 \sum_{m=0}^{3} |\ell_m(w, t)|^2 \;=\; c_3(v)\, t^2 + 2\|\tilde{z}\|_2^2.
 \end{equation}
-Choose $K := 4$ (noting $\|z_*\|_2 \le 1$) and fix $r_0 > 0$ sufficiently small that for all $\|w\|_2 \le r_0$ and $|t| \le r_0 / K$ we have $q_m \le 1/4$, $|\delta_m| \le 1/4$, and:
+Choose $K := 4$ (noting $\|z_*\|_2 = |\beta_1|/2 \le \frac{1}{\sqrt{6}} < 1$) and fix $r_0 > 0$ sufficiently small that the nine neighborhoods $\overline{U([v], r_0)}$ are pairwise disjoint and for all $\|w\|_2 \le r_0$ and $|t| \le r_0 / K$ we have $q_m \le 1/4$, $|\delta_m| \le 1/4$, and:
 \begin{itemize}[leftmargin=2em]
-\item \emph{Outer annulus $K|t| \le \|w\|_2 \le r_0$:} Since $\|\tilde{z}\|_2 \ge \|w\|_2 - |t|\|z_*\|_2 \ge \frac{3}{4}\|w\|_2$, \eqref{eq:pythag} implies $\sum_m |\ell_m|^2 \ge \frac{9}{8}\|w\|_2^2$, and shrinking $r_0$ ensures $\sum_m q_m \ge \|w\|_2^2$ and $\sum_m \delta_m^2 \le 8 C_1^2 \|w\|_2^2$.
-Because $u \mapsto u\ln(1/u)$ is concave and increasing on $[0, 1/e]$, taking $r_0 < e^{-1/2}$ gives
+\item \emph{Outer annulus $K|t| \le \|w\|_2 \le r_0$:} Since $\|\tilde{z}\|_2 \ge \|w\|_2 - |t|\|z_*\|_2 \ge \frac{3}{4}\|w\|_2$, \eqref{eq:pythag} implies $\sum_m |\ell_m|^2 \ge \frac{9}{8}\|w\|_2^2$, and shrinking $r_0$ absorbs the cubic remainder so $Q(w, t) \ge \|w\|_2^2$.
+In the upper direction, $\|A w\|_2 = \sqrt{2}\|w\|_2$ and only basis $m = 1$ is perturbed with $\|H_1\|_{\mathrm{op}} = 1$, so on the outer annulus (where $|t| \le \frac{1}{4}\|w\|_2$) shrinking $r_0$ ensures $Q(w, t) \le (\sqrt{2}\|w\|_2 + |t| + C_0(t^2 + \|w\|_2^2))^2 \le 4\|w\|_2^2$ (since $(\sqrt{2} + \frac{1}{4})^2 < 4$), while $\sum_{m=0}^3 \delta_m^2 \le 4 C_1^2 (\frac{5}{4}\|w\|_2)^2 \le 8 C_1^2 \|w\|_2^2$.
+Requiring $r_0 \le \frac{1}{2\sqrt{e}}$ guarantees $Q(w, t) \le 4 r_0^2 \le e^{-1}$ throughout the outer annulus.
+Because $\phi(u) := u\ln(1/u)$ is concave on $[0, 1]$ with $\phi(0) = 0$ (hence subadditive) and increasing on $[0, e^{-1}]$, we have $\|w\|_2^2 \le Q(w, t) \le e^{-1}$ and therefore
 \begin{equation*}
 \sum_{m=0}^{3} q_m \ln(1/q_m)
-\;\ge\; \Bigl(\sum_{m=0}^{3} q_m\Bigr)\ln\!\Bigl(\Bigl(\sum_{m=0}^{3} q_m\Bigr)^{-1}\Bigr)
-\;\ge\; \|w\|_2^2 \ln(1/\|w\|_2^2).
+\;\ge\; Q(w, t)\ln\!\left(\frac{1}{Q(w, t)}\right)
+\;\ge\; \|w\|_2^2 \ln\!\left(\frac{1}{\|w\|_2^2}\right).
 \end{equation*}
-Choosing $r_0$ small enough that $\frac{1}{2}\ln(1/r_0^2) > \ln 2 + \frac{64}{3} C_1^2 + 1$, \eqref{eq:entropy_group} and \eqref{eq:h2_quad} give
+Choosing $r_0$ small enough that $\frac{1}{2}\ln(1/r_0^2) \ge 4\ln 2 + \frac{64}{3} C_1^2$, substituting into \eqref{eq:entropy_group} and \eqref{eq:h2_quad} (using $Q \le 4\|w\|_2^2$) yields
 \begin{equation}
 \label{eq:annulus_lb}
 \Sbar_{U^{(t)}}(\psi) - \ln 2 \;\ge\; \frac{1}{8}\|w\|_2^2 \ln\!\left(\frac{1}{\|w\|_2^2}\right)
@@ -534,37 +617,49 @@ Choosing $r_0$ small enough that $\frac{1}{2}\ln(1/r_0^2) > \ln 2 + \frac{64}{3}
 \;=\; 2 t^2 \ln\!\left(\frac{1}{16 t^2}\right),
 \end{equation}
 which strictly exceeds $\frac{c_3(v)}{4} t^2 \ln(1/t^2) + O(t^2)$ (since $2 > \frac{1}{12} \ge \frac{c_3(v)}{4}$) for all sufficiently small $|t|$.
+In particular, no minimizer on $\overline{U([v], r_0)}$ lies in the outer annulus or on its boundary $\|w\|_2 = r_0$.
 
 \item \emph{Inner ball $\|w\|_2 \le K|t|$:} Write $w = t E(z_* + u)$ with $\|u\|_2 \le K + \|z_*\|_2 \le 5$.
-Then $q_m(w, t) = t^2 |\rho_m + (Bu)_m|^2 + O(|t|^3)$ and $\delta_m(w, t) = t(\delta_m^{(1)} + \gamma_m(u)) + O(t^2)$, where $\gamma_m(u)$ is linear in $u$ ($|\gamma_m(u)| \le C_2 \|u\|_2$).
-Substituting into \eqref{eq:entropy_group} and \eqref{eq:h2_quad} and using \eqref{eq:pythag} gives uniformly on $\|u\|_2 \le 5$:
+Then $q_m(w, t) = t^2 |\rho_m + (Bu)_m|^2 + r_m(u, t)$ with $|r_m(u, t)| \le C'|t|^3$ uniformly for $\|u\|_2 \le 5$, and $\delta_m(w, t) = t(\delta_m^{(1)} + \gamma_m(u)) + O(t^2)$, where $\gamma_m(u)$ is $\R$-linear in $u$ ($|\gamma_m(u)| \le C_2 \|u\|_2$).
+To handle points where $\rho_m + (Bu)_m = 0$ uniformly, note that since $\phi(x) = x\ln(1/x)$ is increasing on $[0, e^{-1}]$ and concave with $\phi(0) = 0$ (hence subadditive), any $x, y \in [0, e^{-1}]$ satisfy
+\begin{equation}
+\label{eq:phi_mod}
+\bigl|\phi(x) - \phi(y)\bigr| \;\le\; \phi(|x - y|) \;=\; |x - y|\ln\!\left(\frac{1}{|x - y|}\right).
+\end{equation}
+Applying \eqref{eq:phi_mod} with $x = q_m(w, t)$ and $y = t^2 |\rho_m + (Bu)_m|^2$ (both in $[0, e^{-1}]$ for sufficiently small $|t|$) yields $|\phi(q_m) - \phi(t^2|\rho_m + (Bu)_m|^2)| \le C'|t|^3 \ln(1/(C'|t|^3)) = O(|t|^3 \ln(1/|t|))$ uniformly on $\|u\|_2 \le 5$.
+Substituting into \eqref{eq:entropy_group} and \eqref{eq:h2_quad} and using \eqref{eq:pythag} gives, uniformly on $\|u\|_2 \le 5$ with $L_t := \ln(1/t^2)$,
 \begin{equation}
 \label{eq:inner_exp}
 \Sbar_{U^{(t)}}(\psi) - \ln 2
-\;=\; \frac{c_3(v) + 2\|u\|_2^2}{4}\, t^2 \ln\!\left(\frac{1}{t^2}\right)
+\;=\; \frac{c_3(v) + 2\|u\|_2^2}{4}\, t^2 L_t
 + \bigl(K_3(v) + \psi_v(u)\bigr) t^2
-+ O\bigl(|t|^3 \ln(1/|t|)\bigr),
++ O\bigl(|t|^3 L_t\bigr),
 \end{equation}
 where
 \begin{equation}
 \label{eq:K3v}
 K_3(v) \;:=\; \frac{1}{4}\sum_{m=0}^{3} \alpha_m^2\bigl(1 - \ln 2 - \ln \alpha_m^2\bigr) - \frac{1}{2}\sum_{m=0}^{3}\bigl(\delta_m^{(1)}\bigr)^2,
 \end{equation}
-and $|\psi_v(u)| \le C_3(\|u\|_2 + \|u\|_2^2)$ for a constant $C_3$ independent of $t$ (using continuity of $s \mapsto s\ln s$ and Lipschitz continuity of $\sum |\rho_m + (Bu)_m|^2 \ln |\rho_m + (Bu)_m|^2$ near $|\rho_m| = \alpha_m > 0$).
-Completing the square on $\frac{1}{2}\|u\|_2^2 \ln(1/t^2) - C_3 \|u\|_2$ shows that every minimizer satisfies $\|u\|_2 = O(1/\ln(1/t^2))$ and hence
+and $\psi_v(u)$ collects the remaining $t^2$-order terms with $\psi_v(0) = 0$.
+Because $z \mapsto |z|^2 \ln |z|^2$ is $C^1$ on $\C$ (with continuous gradient $2z(1 + \ln|z|^2)$ vanishing at $z = 0$), it is Lipschitz on bounded subsets of $\C$; combined with the quadratic terms in $u$, there exists $C_3 > 0$ independent of $t$ such that $|\psi_v(u)| \le C_3(\|u\|_2 + \|u\|_2^2)$ for all $\|u\|_2 \le 5$.
+Comparing any minimizer $u_t$ of \eqref{eq:inner_exp} against $u = 0$ yields
+\begin{equation*}
+\left(\frac{L_t}{2} - C_3\right)\|u_t\|_2^2 \;\le\; C_3\|u_t\|_2 + O(|t| L_t).
+\end{equation*}
+For sufficiently small $|t|$ (so $L_t > 4 C_3$), this forces $\|u_t\|_2 = O(L_t^{-1})$, whence $|\psi_v(u_t)| = O(L_t^{-1})$ and $|t|^3 L_t = o(t^2 / L_t)$, establishing
 \begin{equation}
 \label{eq:local_min}
-\min_{[\psi] \in B([v], r_0)} \Sbar_{U^{(t)}}(\psi)
+\min_{[\psi] \in \overline{U([v], r_0)}} \Sbar_{U^{(t)}}(\psi)
 \;=\; \ln 2 + \frac{c_3(v)}{4}\, t^2 \ln\!\left(\frac{1}{t^2}\right) + K_3(v)\, t^2 + O\!\left(\frac{t^2}{\ln(1/t^2)}\right).
 \end{equation}
 \end{itemize}
 
 \smallskip
 \noindent\textbf{Step 3: Global compactness closure and evaluation of constants.}
-Let $\Omega := \CP^2 \setminus \bigcup_{[v] \in \mathcal{M}_3} B([v], r_0)$.
-Since $\Omega$ is compact and $\Sbar_{\MUB_3}(\psi) > \ln 2$ on $\Omega$ by Lemma~\ref{lem:ht3}(b), there exists $\eta_0 > 0$ such that $\inf_{\Omega} \Sbar_{\MUB_3} = \ln 2 + \eta_0$.
-Because $(t, [\psi]) \mapsto \Sbar_{U^{(t)}}(\psi)$ is uniformly continuous on $[-1, 1] \times \CP^2$, there exists $t_1 > 0$ such that $\inf_{\Omega} \Sbar_{U^{(t)}} \ge \ln 2 + \frac{1}{2}\eta_0$ for all $|t| < t_1$.
-Hence for all sufficiently small $|t|$, every global minimizer of $\Sbar_{U^{(t)}}$ lies inside $\bigcup_{[v] \in \mathcal{M}_3} B([v], r_0)$.
+Let $\Omega := \CP^2 \setminus \bigcup_{[v] \in \mathcal{M}_3} U([v], r_0)$.
+Because each $U([v], r_0)$ is open in compact $\CP^2$, the complement $\Omega$ is compact, and $\Sbar_{\MUB_3}(\psi) > \ln 2$ on $\Omega$ by Lemma~\ref{lem:ht3}(c), so $\inf_{\Omega} \Sbar_{\MUB_3} = \ln 2 + \eta_0$ for some $\eta_0 > 0$.
+By uniform continuity of $(t, [\psi]) \mapsto \Sbar_{U^{(t)}}(\psi)$ on $[-1, 1] \times \CP^2$, there exists $t_1 > 0$ such that $\inf_{\Omega} \Sbar_{U^{(t)}} \ge \ln 2 + \frac{1}{2}\eta_0$ for all $|t| < t_1$.
+Hence for all sufficiently small $|t|$, every global minimizer of $\Sbar_{U^{(t)}}$ lies inside $\bigcup_{[v] \in \mathcal{M}_3} \overline{U([v], r_0)}$.
 Taking the minimum of \eqref{eq:local_min} over all $9$ basins selects the $6$ basins with smaller leading coefficient $c_3(v) = \frac{1}{12}$ (giving $\frac{c_3(v)}{4} = \frac{1}{48}$, strictly smaller than $\frac{1}{12}$ on the remaining $3$ basins).
 Substituting \eqref{eq:c3_01} and \eqref{eq:delta_sum} into \eqref{eq:K3v} yields
 \begin{equation*}
@@ -575,24 +670,25 @@ K_3 \;=\; \frac{1}{4}\left[\frac{1}{12}(1 - \ln 2) + \frac{3}{72}\ln 72 + \frac{
 completing the proof of \eqref{eq:n3_asym} and Theorem~\ref{thm:n3}.
 \end{proof}
 
-Table~\ref{tab:n3} and Figure~\ref{fig:n3} compare the exact two-term asymptotic law \eqref{eq:n3_asym} against 55-digit evaluations of $\Smin(U^{(t)})$ across $t \in [0.005, 0.3]$, reaching a macroscopic violation of $+0.005340$ above $\ln 2$ at $t = 0.3$.
+Table~\ref{tab:n3} and Figure~\ref{fig:n3} compare the exact two-term asymptotic law \eqref{eq:n3_asym} against local candidate minima $\widehat{S}_{\min}(U^{(t)}) = \Sbar_{U^{(t)}}(\psi_t^*)$ obtained via multi-start optimization and refined by 55-digit Newton iteration in a projective chart to gradient norm $< 10^{-35}$ in \texttt{verify/\allowbreak hp\_check.py}.
+Note that for any candidate state $\psi_t^*$ one has $\Smin(U^{(t)}) \le \widehat{S}_{\min}(U^{(t)})$, so Table~\ref{tab:n3} serves purely as a quantitative illustration of the local minimizing branch; the strict inequality $\Smin(U^{(t)}) > \ln 2$ for sufficiently small $t \neq 0$ is proved analytically by Theorem~\ref{thm:n3} without certifying global optimality numerically at finite $t = 0.3$.
 
 \begin{table}[t]
 \centering
-\caption{Comparison of the asymptotic formula $\Delta_{\mathrm{asym}}(t) = \frac{1}{48}t^2\ln(1/t^2) + K_3 t^2$ from Theorem~\ref{thm:n3} against 55-digit evaluated $\Smin(U^{(t)}) - \ln 2$ (from \texttt{verify/\allowbreak hp\_check.py}). The proof of Theorem~\ref{thm:n3} is purely analytical; this table serves as quantitative illustration.}
+\caption{Comparison of the asymptotic formula $\Delta_{\mathrm{asym}}(t) = \frac{1}{48}t^2\ln(1/t^2) + K_3 t^2$ from Theorem~\ref{thm:n3} against 55-digit Newton-refined local candidate minima $\widehat{S}_{\min}(U^{(t)})$ (chart gradient norm $< 10^{-35}$, from \texttt{verify/\allowbreak hp\_check.py}). The proof of Theorem~\ref{thm:n3} is purely analytical; these local candidate values serve as quantitative illustration.}
 \label{tab:n3}
 \small
 \begin{tabular}{@{}rrrrr@{}}
 \toprule
-$t$ & $\Smin(U^{(t)})$ & $\Smin(U^{(t)}) - \ln 2$ & $\Delta_{\mathrm{asym}}(t)$ & Ratio \\
+$t$ & $\widehat{S}_{\min}(U^{(t)})$ & $\widehat{S}_{\min}(U^{(t)}) - \ln 2$ & $\Delta_{\mathrm{asym}}(t)$ & Ratio \\
 \midrule
-0.005 & 0.693153142609 & $5.96205 \times 10^{-6}$ & $6.05773 \times 10^{-6}$ & 0.9842 \\
-0.010 & 0.693168090432 & $2.09099 \times 10^{-5}$ & $2.13428 \times 10^{-5}$ & 0.9797 \\
-0.020 & 0.693219006678 & $7.18261 \times 10^{-5}$ & $7.38188 \times 10^{-5}$ & 0.9730 \\
-0.050 & 0.693497576407 & $3.50396 \times 10^{-4}$ & $3.65921 \times 10^{-4}$ & 0.9576 \\
-0.100 & 0.694245884640 & $1.09870 \times 10^{-3}$ & $1.17487 \times 10^{-3}$ & 0.9352 \\
-0.200 & 0.696294677113 & $3.14750 \times 10^{-3}$ & $3.54424 \times 10^{-3}$ & 0.8881 \\
-0.300 & 0.698487173775 & $5.33999 \times 10^{-3}$ & $6.45405 \times 10^{-3}$ & 0.8274 \\
+0.005 & 0.6931531426093 & $5.96205 \times 10^{-6}$ & $6.05773 \times 10^{-6}$ & 0.9842 \\
+0.010 & 0.6931680904322 & $2.09099 \times 10^{-5}$ & $2.13428 \times 10^{-5}$ & 0.9797 \\
+0.020 & 0.6932190066777 & $7.18261 \times 10^{-5}$ & $7.38188 \times 10^{-5}$ & 0.9730 \\
+0.050 & 0.6934975764072 & $3.50396 \times 10^{-4}$ & $3.65921 \times 10^{-4}$ & 0.9576 \\
+0.100 & 0.6942458846400 & $1.09870 \times 10^{-3}$ & $1.17487 \times 10^{-3}$ & 0.9352 \\
+0.200 & 0.6962946771134 & $3.14750 \times 10^{-3}$ & $3.54424 \times 10^{-3}$ & 0.8881 \\
+0.300 & 0.6984871737751 & $5.33999 \times 10^{-3}$ & $6.45405 \times 10^{-3}$ & 0.8274 \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -600,48 +696,82 @@ $t$ & $\Smin(U^{(t)})$ & $\Smin(U^{(t)}) - \ln 2$ & $\Delta_{\mathrm{asym}}(t)$ 
 \begin{figure}[t]
 \centering
 \includegraphics[width=\linewidth]{figures/fig2_n3_violation.pdf}
-\caption{Refutation of Conjecture~\ref{conj:prcpz1}(a) at $N = 3$ via the explicit family $U^{(t)} = (I, F\,\mathrm{diag}(1,e^{it},e^{-it}), F P, F P^2)$: (a) excess $\Smin(U^{(t)}) - \ln 2$ across $t \in (0, 0.3]$; (b) log-log verification of the exact singular-logarithm scaling $\frac{1}{48}t^2\ln(1/t^2) + K_3 t^2$ as $t \to 0^+$.}
+\caption{Refutation of Conjecture~\ref{conj:prcpz1}(a) at $N = 3$ via the explicit family $U^{(t)} = (I, F\,\mathrm{diag}(1,e^{it},e^{-it}), F P, F P^2)$: (a) 55-digit Newton-refined local candidate excess $\widehat{S}_{\min}(U^{(t)}) - \ln 2$ across $t \in (0, 0.3]$ vs.\ Theorem~\ref{thm:n3}; (b) log-log comparison against the exact singular-logarithm scaling $\frac{1}{48}t^2\ln(1/t^2) + K_3 t^2$ as $t \to 0^+$.}
 \label{fig:n3}
 \end{figure}
 
-\section{General Singular-Logarithm Instability Criterion}
+\section{General Singular-Logarithm Instability and Unconditional Refutation at \texorpdfstring{$N = 9$}{N = 9}}
 \label{sec:instability}
 
-The obstruction mechanism of Theorem~\ref{thm:n3} is not special to $N = 3$; it governs any complete set of MUBs whose global minimizers exhibit flat nonzero outcome probabilities and overdetermined zero supports.
+The obstruction mechanism of Theorem~\ref{thm:n3} is not special to $N = 3$.
+In fact, for any complete set of MUBs in dimension $N \ge 3$, flatness of all global minimizers automatically enforces finiteness of the minimizer set, spanning of $v^\perp$ by the zero-outcome rows, and an overdetermined zero count $Z(v) > N - 1$.
 
 \begin{theorem}[General singular-logarithm instability of flat-minimizer MUBs]
 \label{thm:instability}
-Let $N \ge 3$, and let $U = (U_0, U_1, \dots, U_N) \in \mathcal{U}(N)^{N+1}$ be any complete set of $L = N + 1$ MUBs in $\C^N$ whose global minimizer set $\mathcal{M}(U) := \{[v] \in \CP^{N-1} : \Sbar_U(v) = \Smin(U)\}$ is finite.
-Suppose that for every $[v] \in \mathcal{M}(U)$:
-\begin{enumerate}[label=(\roman*),leftmargin=2em]
-\item \textbf{Flat nonzero probabilities:} in every basis $m \in \{0, \dots, N\}$, all nonzero outcome probabilities $p^{(m)}_j(v) = |(U_m v)_j|^2$ are equal (to $1/s_m(v)$, where $s_m(v) := |\{j : p^{(m)}_j(v) > 0\}|$);
-\item \textbf{Overdetermined spanning zero constraints:} the total number of zero outcomes $Z(v) := \sum_{m=0}^{N} (N - s_m(v))$ satisfies $Z(v) > N - 1$, and the $Z(v)$ zero-outcome rows $\{\bra{b_{m,j}} : p^{(m)}_j(v) = 0\}$ span $v^\perp$ (i.e., the $Z(v) \times (N-1)$ matrix $B_v$ has full column rank $N - 1$).
-\end{enumerate}
-For $H = (H_1, \dots, H_N) \in \mathrm{Herm}(N)^N$ (with $H_0 := 0$), consider the smooth perturbation $U(\varepsilon) := (U_0, U_1 e^{i\varepsilon H_1}, \dots, U_N e^{i\varepsilon H_N})$.
-Then there exists a proper real-algebraic subset $\mathcal{Z} \subsetneq \mathrm{Herm}(N)^N$ such that for every $H \in \mathrm{Herm}(N)^N \setminus \mathcal{Z}$ there exist constants $c_*(H) > 0$ and $\varepsilon_0(H) > 0$ satisfying
+Let $N \ge 3$, and let $U = (U_0, U_1, \dots, U_N) \in \mathcal{U}(N)^{N+1}$ be any complete set of $L = N + 1$ MUBs in $\C^N$ with global minimizer set $\mathcal{M}(U) := \{[v] \in \CP^{N-1} : \Sbar_U(v) = \Smin(U)\}$.
+Suppose that every $[v] \in \mathcal{M}(U)$ has \textbf{flat nonzero probabilities}: in each basis $m \in \{0, \dots, N\}$, all nonzero outcome probabilities $p^{(m)}_j(v) = |(U_m v)_j|^2$ are equal (to $1/s_m(v)$, where $s_m(v) := |\{j : p^{(m)}_j(v) > 0\}|$).
+Then:
+\begin{enumerate}[label=(\alph*),leftmargin=2em]
+\item $\mathcal{M}(U)$ is finite, and for every $[v] \in \mathcal{M}(U)$, the total number of zero outcomes $Z(v) := \sum_{m=0}^N (N - s_m(v))$ satisfies $Z(v) > N - 1$, while the $Z(v) \times (N - 1)$ zero-row matrix $B_v$ (with respect to any orthonormal basis $E_v$ of $v^\perp$) satisfies $B_v^\dagger B_v \succeq I_{N-1}$ (in particular, $\mathrm{rank}(B_v) = N - 1$).
+\item For $H = (H_1, \dots, H_N) \in \mathrm{Herm}(N)^N$ (with $H_0 := 0$), consider the smooth perturbation $U(\varepsilon) := (U_0, U_1 e^{i\varepsilon H_1}, \dots, U_N e^{i\varepsilon H_N})$.
+There exists a proper real-algebraic subset $\mathcal{Z} \subsetneq \mathrm{Herm}(N)^N$ such that for every $H \in \mathrm{Herm}(N)^N \setminus \mathcal{Z}$ there exist constants $c_*(H) > 0$ and $\varepsilon_0(H) > 0$ satisfying
 \begin{equation}
 \label{eq:gen_instab}
 \Smin(U(\varepsilon)) \;\ge\; \Smin(U) + \frac{c_*(H)}{N + 1}\,\varepsilon^2 \ln\!\left(\frac{1}{\varepsilon^2}\right) - O(\varepsilon^2) \;>\; \Smin(U)
 \end{equation}
 for all $0 < |\varepsilon| < \varepsilon_0(H)$.
+\end{enumerate}
 \end{theorem}
 
 \begin{proof}
+\textbf{Part (a).}
+Fix any flat-support state $[v] \in \mathcal{M}(U)$, and let $Z_m(v) := \{j : p^{(m)}_j(v) = 0\}$ so $|Z_m(v)| = N - s_m(v)$.
+By the purity identity in \eqref{eq:mub_recon}, $\sum_{m=0}^N \frac{1}{s_m(v)} = 2$.
+Substituting $p^{(m)}_j(v) = \frac{1}{s_m(v)} \mathbf{1}_{j \notin Z_m(v)}$ into the reconstruction identity \eqref{eq:mub_recon} and using $\sum_{j \notin Z_m(v)} \Pi_{m,j} = I_N - \sum_{j \in Z_m(v)} \Pi_{m,j}$ yields
+\begin{equation*}
+I_N + \ket{v}\bra{v}
+\;=\; \sum_{m=0}^{N} \frac{1}{s_m(v)}\left(I_N - \sum_{j \in Z_m(v)} \Pi_{m,j}\right)
+\;=\; 2 I_N - \sum_{m=0}^{N} \frac{1}{s_m(v)} \sum_{j \in Z_m(v)} \Pi_{m,j},
+\end{equation*}
+and hence the exact weighted tight-frame identity
+\begin{equation}
+\label{eq:flat_frame}
+\sum_{m=0}^{N} \frac{1}{s_m(v)} \sum_{j \in Z_m(v)} \Pi_{m,j} \;=\; I_N - \ket{v}\bra{v}.
+\end{equation}
+First, each support pattern $(Z_0(v), \dots, Z_N(v))$ determines every $s_m(v)$ and hence every probability $p^{(m)}_j(v)$, which uniquely determines $\ket{v}\bra{v}$ by \eqref{eq:mub_recon}; therefore $|\mathcal{M}(U)| \le 2^{N(N+1)} < \infty$.
+Second, for every $w \in v^\perp$, \eqref{eq:flat_frame} gives
+\begin{equation*}
+\|w\|_2^2 \;=\; \sum_{m=0}^{N} \frac{1}{s_m(v)} \sum_{j \in Z_m(v)} \bigl|\braket{b_{m,j}}{w}\bigr|^2
+\;\le\; \sum_{m=0}^{N} \sum_{j \in Z_m(v)} \bigl|\braket{b_{m,j}}{w}\bigr|^2
+\;=\; \|A_v w\|_2^2,
+\end{equation*}
+so $B_v^\dagger B_v \succeq I_{N-1}$ and $\lambda_v := \lambda_{\min}(B_v^\dagger B_v) \ge 1 > 0$.
+Third, taking traces in \eqref{eq:flat_frame} yields $\sum_{m=0}^N \frac{N - s_m(v)}{s_m(v)} = N - 1$.
+Since $s_m(v) \ge 1$ for every $m$, we have $Z(v) = \sum_{m=0}^N (N - s_m(v)) \ge N - 1$, with equality $Z(v) = N - 1$ if and only if every basis with $s_m(v) < N$ satisfies $s_m(v) = 1$.
+In that case $\sum_{m=0}^N \frac{1}{s_m(v)} = 2$ forces $s_{m_0}(v) = 1$ for a single basis $m_0$ and $s_m(v) = N$ for all $m \neq m_0$, meaning $\ket{v}$ is a basis vector of $U_{m_0}$ with $\Sbar_U(v) = \frac{N}{N+1}\ln N$.
+However, no basis vector can be a global minimizer for $N \ge 3$: at $N = 3$, every complete MUB is equivalent to $\MUB_3$ \cite{BrierleyWeigert2009,BrierleyWeigertBengtsson2010} and satisfies $\Smin(U) = \ln 2 < \frac{3}{4}\ln 3$; for every $N \ge 4$, Lemma~\ref{lem:mub_universal} below proves $\Smin(U) \le H_N - 1 < \frac{N}{N+1}\ln N$ (since $g(4) = \frac{4}{5}\ln 4 - \frac{13}{12} > 0$ and $g(N) = \frac{N}{N+1}\ln N - (H_N - 1)$ is strictly increasing for $N \ge 4$).
+Hence $Z(v) > N - 1$ for every $[v] \in \mathcal{M}(U)$.
+
+\smallskip
+\noindent\textbf{Part (b).}
 Fix $[v] \in \mathcal{M}(U)$ and an orthonormal basis $E_v \in \C^{N \times (N-1)}$ of $v^\perp$.
-Let $A_v \in \C^{Z(v) \times N}$ stack the zero rows $\bra{b_{m,j}}$ ($p^{(m)}_j(v) = 0$), so $B_v := A_v E_v \in \C^{Z(v) \times (N-1)}$ has full column rank $N - 1$ by (ii), hence $\lambda_{\min}(B_v^\dagger B_v) > 0$.
-Define the linear map $\beta_v : \mathrm{Herm}(N)^N \to \C^{Z(v)}$ by $(\beta_v(H))_{m,j} := -i\bra{b_{m,j}} H_m \ket{v}$.
+Let $A_v \in \C^{Z(v) \times N}$ stack the zero rows $\bra{b_{m,j}}$ ($j \in Z_m(v)$), so $B_v := A_v E_v \in \C^{Z(v) \times (N-1)}$ satisfies $\lambda_v := \lambda_{\min}(B_v^\dagger B_v) \ge 1$ by Part~(a).
+Define the $\R$-linear map $\beta_v : \mathrm{Herm}(N)^N \to \C^{Z(v)}$ by $(\beta_v(H))_{m,j} := -i\bra{b_{m,j}} H_m \ket{v}$.
 Since $Z(v) > N - 1 = \mathrm{rank}(B_v)$, the orthogonal projection $P_v^\perp := I_{Z(v)} - B_v(B_v^\dagger B_v)^{-1} B_v^\dagger$ onto $\mathrm{col}(B_v)^\perp$ is nonzero.
 For each basis $m \ge 1$, the zero vectors $\{\ket{b_{m,j}} : j \in Z_m(v)\}$ are pairwise orthonormal and orthogonal to $\ket{v}$, so choosing $H_m = \sum_{j \in Z_m(v)} (\zeta_{m,j}\ket{b_{m,j}}\bra{v} + \bar{\zeta}_{m,j}\ket{v}\bra{b_{m,j}}) \in \mathrm{Herm}(N)$ realizes arbitrary complex values $\bra{b_{m,j}} H_m \ket{v} = \zeta_{m,j}$ independently across all $m \ge 1$ and $j \in Z_m(v)$.
 Hence the image of $\beta_v$ is the entire coordinate subspace $W_1 \subset \C^{Z(v)}$ corresponding to indices with $m \ge 1$.
-Could $P_v^\perp$ vanish on $W_1$?
 Because $P_v^\perp$ is Hermitian, $P_v^\perp(W_1) = \{0\}$ would imply $\mathrm{col}(P_v^\perp) \subset W_1^\perp = W_0$, the coordinate subspace of $m = 0$.
-Thus any nonzero $y \in \mathrm{col}(P_v^\perp)$ would be supported solely on $m = 0$ and satisfy $B_v^\dagger y = 0$.
-However, the $N - s_0(v)$ zero rows of $U_0$ are pairwise orthonormal vectors in $v^\perp$, so the $m = 0$ block of $B_v$ has full row rank $N - s_0(v)$; hence $B_v^\dagger y = 0$ forces $y = 0$, a contradiction.
+Any nonzero $y \in \mathrm{col}(P_v^\perp)$ would then be supported solely on $m = 0$ and satisfy $B_v^\dagger y = 0$; however, the $N - s_0(v)$ zero rows of $U_0$ are pairwise orthonormal vectors in $v^\perp$, so the $m = 0$ block of $B_v$ has full row rank $N - s_0(v)$, forcing $y = 0$, a contradiction.
 Therefore $P_v^\perp \beta_v(H) \not\equiv 0$ on $\mathrm{Herm}(N)^N$, so the quadratic polynomial $q_v(H) := \|P_v^\perp \beta_v(H)\|_2^2$ is not identically zero.
-Because $\mathcal{M}(U)$ is finite, the real-algebraic subset $\mathcal{Z} := \bigcup_{[v] \in \mathcal{M}(U)} \{H : q_v(H) = 0\}$ is proper in $\mathrm{Herm}(N)^N$, and for every $H \notin \mathcal{Z}$ we have $c_*(H) := \min_{[v] \in \mathcal{M}(U)} q_v(H) > 0$.
+Because $\mathcal{M}(U)$ is finite by Part~(a), the real-algebraic subset $\mathcal{Z} := \bigcup_{[v] \in \mathcal{M}(U)} \{H : q_v(H) = 0\}$ is proper in $\mathrm{Herm}(N)^N$, and for every $H \notin \mathcal{Z}$ we have $c_*(H) := \min_{[v] \in \mathcal{M}(U)} q_v(H) > 0$.
 
-Now fix $H \notin \mathcal{Z}$ and $[v] \in \mathcal{M}(U)$.
-For $[\psi] \in B([v], r_0)$ written as $\ket{\psi} = \sqrt{1 - \|w\|_2^2}\,\ket{v} + \ket{w}$ ($w \in v^\perp$), let $q_{m,j}$ ($j \in Z_m(v)$) be the perturbed zero probabilities in basis $m$, $Q_m := \sum_{j \in Z_m(v)} q_{m,j}$, and $\tilde{p}_{m,j} := p_{m,j}/(1 - Q_m)$ ($j \notin Z_m(v)$) the normalized nonzero probabilities.
+Now fix $H \notin \mathcal{Z}$ and $[v] \in \mathcal{M}(U)$, and set
+\begin{equation*}
+z_* \;:=\; (B_v^\dagger B_v)^{-1} B_v^\dagger \beta_v(H) \in \C^{N-1},
+\qquad
+w_* \;:=\; E_v z_* \in v^\perp.
+\end{equation*}
+For $[\psi] \in \overline{U([v], r_0)}$ written as $\ket{\psi} = \sqrt{1 - \|w\|_2^2}\,\ket{v} + \ket{w}$ ($w \in v^\perp$, $\|w\|_2 \le r_0$), let $q_{m,j}$ ($j \in Z_m(v)$) be the perturbed zero probabilities in basis $m$, $Q_m := \sum_{j \in Z_m(v)} q_{m,j}$, $Q(w, \varepsilon) := \sum_{m=0}^N Q_m$, and $\tilde{p}_{m,j} := p_{m,j}/(1 - Q_m)$ ($j \notin Z_m(v)$).
 By the exact Shannon grouping identity,
 \begin{equation}
 \label{eq:gen_group}
@@ -653,50 +783,97 @@ H\bigl(p^{(m)}(\psi)\bigr) - \ln s_m(v)
 + (1 - Q_m)\bigl(H(\tilde{p}^{(m)}) - \ln s_m(v)\bigr).
 \end{aligned}
 \end{equation}
-By hypothesis~(i), $\tilde{p}^{(m)}$ is perturbed around the uniform distribution $(1/s_m(v), \dots, 1/s_m(v))$, which is a stationary point of $H$.
-Thus there is zero first-order linear drop in $H(\tilde{p}^{(m)}) - \ln s_m(v)$: by Taylor's theorem, $H(\tilde{p}^{(m)}) - \ln s_m(v) \ge -C_1(\|w\|_2^2 + \varepsilon^2)$ for all $\|w\|_2 \le r_0$ and $|\varepsilon| \le r_0$.
-Meanwhile, the exact least-squares decomposition gives $\sum_{m, j \in Z_m(v)} |\braket{b_{m,j}}{w} + i\varepsilon \bra{b_{m,j}}H_m\ket{v}|^2 \ge q_v(H)\varepsilon^2 + \lambda_{\min}(B_v^\dagger B_v)\|w - \varepsilon w_*\|_2^2$.
-Let $Q(w, \varepsilon) := \sum_{m=0}^{N} Q_m = \sum_{m, j \in Z_m(v)} q_{m,j}$. Since $u \mapsto u\ln(1/u)$ is concave on $[0, 1]$ with $0 \ln(1/0) = 0$, subadditivity yields $\sum_{m, j \in Z_m(v)} q_{m,j}\ln(1/q_{m,j}) \ge Q(w,\varepsilon)\ln(1/Q(w,\varepsilon))$ without requiring every individual residual entry to be nonzero. Repeating the outer-annulus ($K|\varepsilon| \le \|w\|_2 \le r_0$), inner-ball ($\|w\|_2 \le K|\varepsilon|$, where $Q(w,\varepsilon) \ge q_v(H)\varepsilon^2 - O(|\varepsilon|^3)$ and $Q(w,\varepsilon) \le C_2\varepsilon^2$), and global compactness arguments from Theorem~\ref{thm:n3} (with $\lambda_{\min}(B_v^\dagger B_v) > 0$ replacing $2$) yields \eqref{eq:gen_instab}.
+Because $\tilde{p}^{(m)}$ is perturbed around the uniform distribution $(1/s_m(v), \dots, 1/s_m(v))$, which is a stationary point of $H$, Taylor's theorem gives $H(\tilde{p}^{(m)}) - \ln s_m(v) \ge -C_1(\|w\|_2^2 + \varepsilon^2)$ for small $\|w\|_2, |\varepsilon|$.
+Meanwhile, the least-squares decomposition gives
+\begin{equation*}
+\sum_{m=0}^{N}\sum_{j \in Z_m(v)} \bigl|\braket{b_{m,j}}{w} + i\varepsilon \bra{b_{m,j}}H_m\ket{v}\bigr|^2
+\;\ge\; q_v(H)\varepsilon^2 + \lambda_v \|w - \varepsilon w_*\|_2^2.
+\end{equation*}
+Furthermore, by the algebraic identity $\sum_{m,j} q_{m,j}\ln(1/q_{m,j}) = Q\ln(1/Q) + Q H((q_{m,j}/Q)_{m,j}) \ge Q\ln(1/Q)$, we avoid requiring individual residual entries to be nonzero.
+Choose $K = K(H, v)$ large enough that
+\begin{equation*}
+K \;\ge\; 2\|w_*\|_2
+\qquad \text{and} \qquad
+\frac{\lambda_v K^2}{16} \;>\; q_v(H).
+\end{equation*}
+On the outer annulus $K|\varepsilon| \le \|w\|_2 \le r_0(H, v)$, we have $\|w - \varepsilon w_*\|_2 \ge \frac{1}{2}\|w\|_2$, so the linearized zero-probability sum is at least $\frac{\lambda_v}{4}\|w\|_2^2$ while $Q(w, \varepsilon) = O(\|w\|_2^2)$.
+Shrinking $r_0(H, v) > 0$ ensures $\frac{\lambda_v}{8}\|w\|_2^2 \le Q(w, \varepsilon) \le e^{-1}$ and that $\frac{1}{2}Q\ln(1/Q)$ dominates all smooth $O(\|w\|_2^2)$ terms in \eqref{eq:gen_group}, giving
+\begin{equation*}
+(N + 1)\bigl(\Sbar_{U(\varepsilon)}(\psi) - \Smin(U)\bigr)
+\;\ge\; \frac{\lambda_v}{16}\|w\|_2^2 \ln\!\left(\frac{8}{\lambda_v \|w\|_2^2}\right)
+\;\ge\; \frac{\lambda_v K^2}{16}\,\varepsilon^2\ln\!\left(\frac{1}{\varepsilon^2}\right) - O(\varepsilon^2),
+\end{equation*}
+which strictly exceeds $q_v(H)\varepsilon^2\ln(1/\varepsilon^2) - O(\varepsilon^2)$ for all sufficiently small $|\varepsilon|$.
+On the inner ball $\|w\|_2 \le K|\varepsilon|$, we have $q_v(H)\varepsilon^2 - O(|\varepsilon|^3) \le Q(w, \varepsilon) \le C_2\varepsilon^2 \le e^{-1}$ for small $|\varepsilon|$, whence $Q\ln(1/Q) \ge q_v(H)\varepsilon^2\ln(1/\varepsilon^2) - O(\varepsilon^2)$ and all remaining terms in \eqref{eq:gen_group} are $-O(\varepsilon^2)$, yielding $\Sbar_{U(\varepsilon)}(\psi) - \Smin(U) \ge \frac{q_v(H)}{N+1}\varepsilon^2\ln(1/\varepsilon^2) - O(\varepsilon^2)$.
+Finally, taking $r_0 := \min_{[v] \in \mathcal{M}(U)} r_0(H, v) > 0$ (small enough that the open neighborhoods $U([v], r_0)$ are disjoint), applying the compactness argument of Theorem~\ref{thm:n3} on $\Omega := \CP^{N-1} \setminus \bigcup_{[v] \in \mathcal{M}(U)} U([v], r_0)$, and taking $c_*(H) = \min_{[v] \in \mathcal{M}(U)} q_v(H) > 0$ completes the proof of \eqref{eq:gen_instab}.
 \end{proof}
 
-\begin{corollary}[Flat-support necessity in odd Sanchez-Ruiz attaining dimensions]
+\begin{corollary}[Odd Sanchez-Ruiz bound and unconditional refutation at $N = 9$]
 \label{cor:sr}
-Let $N = 2k - 1 \ge 3$ be an odd integer, and let $U = (U_0, \dots, U_N)$ be any complete set of $L = N + 1 = 2k$ MUBs in $\C^N$.
+\leavevmode
+\begin{enumerate}[label=(\alph*),leftmargin=2em]
+\item Let $N = 2k - 1 \ge 3$ be an odd integer, and let $U = (U_0, \dots, U_N)$ be any complete set of $L = N + 1 = 2k$ MUBs in $\C^N$.
 Then $\Smin(U) \ge \ln k = \ln\frac{N+1}{2}$.
-Moreover, if $\Smin(U) = \ln k$, then every global minimizer $[v] \in \mathcal{M}(U)$ automatically satisfies hypothesis~(i) of Theorem~\ref{thm:instability} with $s_m(v) = k$ for every $m \in \{0, \dots, N\}$, and hence has $Z(v) = (N+1)(k-1) = \frac{N^2 - 1}{2} > N - 1$ zero entries.
+Moreover, if $\Smin(U) = \ln k$, then every global minimizer $[v] \in \mathcal{M}(U)$ automatically has flat nonzero outcome probabilities with $s_m(v) = k$ and $k - 1$ zeros in every basis $m \in \{0, \dots, N\}$ (hence $Z(v) = \frac{N^2 - 1}{2} > N - 1$), so Theorem~\ref{thm:instability} applies unconditionally and $U$ fails to be even a local maximizer of $\Smin$.
+\item For the standard Galois-field complete set $\MUB_9$ over $\F_9$ ($N = 9$, $L = 10$), we have $\Smin(\MUB_9) = \ln 5$, attained explicitly by a flat witness state $\ket{v_9}$. Consequently, the lower-bound half of Conjecture~\ref{conj:prcpz1} is unconditionally false in dimension $N = 9$.
+\end{enumerate}
 \end{corollary}
 
 \begin{proof}
-By the Harremoes-Topsoe sharp linear bound \cite[Thm.~2.5]{HarremoesTopsoe2001}, every $p \in \Delta_{N-1}$ satisfies
-\begin{equation}
-\label{eq:ht_general}
-H(p) \;\ge\; \ln k + k(k - 1)\ln\!\left(\frac{k}{k - 1}\right)\left(\frac{1}{k} - \sum_{j=0}^{N-1} p_j^2\right),
-\end{equation}
-with equality if and only if $p$ is uniform on $k$ outcomes or uniform on $k - 1$ outcomes.
-Summing \eqref{eq:ht_general} over all $2k$ MUBs and using the $2$-design identity $\sum_{m=0}^{N}\sum_{j=0}^{N-1} p^{(m)}_j(v)^2 = 2 = 2k \cdot \frac{1}{k}$ cancels the second term identically and gives $\Sbar_U(v) \ge \ln k$.
-At equality, every basis distribution $p^{(m)}(v)$ must be uniform on $k$ or $k - 1$ outcomes, so $\sum_j p^{(m)}_j(v)^2 \in \{\frac{1}{k}, \frac{1}{k-1}\}$.
-Since $\frac{1}{k-1} > \frac{1}{k}$ and the sum over all $2k$ bases equals $2 = 2k \cdot \frac{1}{k}$, no basis can have support size $k - 1$.
-Thus every basis has exactly $k = \frac{N+1}{2}$ equal nonzero probabilities $\frac{2}{N+1}$ and $k - 1 = \frac{N-1}{2}$ zeros, yielding $Z(v) = (N+1)\frac{N-1}{2} = \frac{N^2 - 1}{2} > N - 1$ for all $N \ge 3$.
+\textbf{Part (a).}
+For any probability vector $p \in \Delta_{N-1}$, setting $C(p) := \sum_{j=0}^{N-1} p_j^2$, concavity of $\ln$ gives $H(p) = \sum_{p_j > 0} p_j \ln(1/p_j) \ge -\ln(\sum_{p_j > 0} p_j^2) = -\ln C(p)$, with equality if and only if $p$ is flat on its support (cf.\ \cite{SanchezRuiz1995}; the sharp secant bound is also given in \cite[Thm.~2.6, eq.~(19)]{HarremoesTopsoe2001}).
+Applying this to each basis distribution $p^{(m)}(v)$ ($C_m := C(p^{(m)}(v))$) and using convexity of $-\ln$ together with the purity identity $\sum_{m=0}^{2k-1} C_m = 2$ from \eqref{eq:mub_recon} yields
+\begin{equation*}
+\Sbar_U(v)
+\;\ge\; -\frac{1}{2k}\sum_{m=0}^{2k-1} \ln C_m
+\;\ge\; -\ln\!\left(\frac{1}{2k}\sum_{m=0}^{2k-1} C_m\right)
+\;=\; -\ln\!\left(\frac{1}{k}\right)
+\;=\; \ln k.
+\end{equation*}
+Equality holds if and only if both inequalities are tight: every $p^{(m)}(v)$ is flat on its support, and all $C_m$ coincide, hence $C_m = 1/k$ and $s_m(v) = k$ for every $m \in \{0, \dots, N\}$.
+Theorem~\ref{thm:instability} therefore applies unconditionally whenever $\Smin(U) = \ln k$.
+
+\smallskip
+\noindent\textbf{Part (b).}
+Index $\C^9$ by $(x, y) \in \F_3^2$ and let $\omega = e^{2\pi i / 3}$.
+Let $\MUB_9$ consist of the computational basis $U_0 = I_9$ together with the $9$ quadratic Fourier bases $U_{(a,b)}$ ($(a, b) \in \F_3^2$) whose rows, indexed by $(c, d) \in \F_3^2$, are
+\begin{equation*}
+\bigl(U_{(a,b)}\bigr)_{(c,d),(x,y)} \;=\; \frac{1}{3}\,\omega^{a(x^2 - y^2) + bxy + cx + dy}.
+\end{equation*}
+Unitarity and pairwise mutual unbiasedness of all $10$ bases hold because the quadratic form $(a - a')(x^2 - y^2) + (b - b')xy$ over $\F_3^2$ has determinant $-((a - a')^2 + (b - b')^2) \not\equiv 0 \pmod 3$ whenever $(a, b) \neq (a', b')$ (also verified exhaustively in exact $\Q(\sqrt{3}, i)$ arithmetic in \texttt{verify/\allowbreak verify\_zero\_float.py}).
+Consider the unit witness state $\ket{v_9} \in \C^9$ supported on the five points $(0,0), (1,0), (-1,0), (0,1), (0,-1) \in \F_3^2$ with respective amplitudes
+\begin{equation*}
+\frac{1}{\sqrt{5}}\bigl(1,\; -1,\; -\omega^2,\; -\omega^2,\; -\omega^2\bigr).
+\end{equation*}
+Since $xy = 0$ on all five support points, in every basis $U_{(a,b)}$ the $(c, d)$ amplitude is
+\begin{equation*}
+\frac{1}{3\sqrt{5}}\Bigl(1 - \omega^a(\omega^c + \omega^{2-c}) - \omega^{-a+2}(\omega^d + \omega^{-d})\Bigr)
+\;=\; \frac{1}{3\sqrt{5}}\bigl(1 + r\,\omega^{a+1} + s\,\omega^{-a-1}\bigr),
+\end{equation*}
+where $r, s \in \{1, -2\}$ as $c, d$ range over $\F_3$ (specifically, $-(\omega^c + \omega^{2-c}) = r\,\omega$ and $-\omega^2(\omega^d + \omega^{-d}) = s\,\omega^{-1}$).
+For every cube root of unity $z \in \{1, \omega, \omega^2\}$ and every $(r, s) \in \{1, -2\}^2$, direct evaluation gives $|1 + r z + s z^{-1}| \in \{0, 3\}$.
+Hence every outcome probability of $\ket{v_9}$ in every basis of $\MUB_9$ belongs to $\{0, \frac{1}{5}\}$ (certified for all $90$ outcomes over $\Q(\sqrt{3}, i)$ using the scaled vector $\sqrt{5}\ket{v_9}$ in \texttt{verify/\allowbreak verify\_zero\_float.py}).
+Normalization forces exactly $5$ nonzero outcomes of probability $\frac{1}{5}$ in each of the $10$ bases, giving $\Sbar_{\MUB_9}(v_9) = \ln 5 = \Smin(\MUB_9)$.
+Part~(a) then yields the unconditional refutation of Conjecture~\ref{conj:prcpz1}(a) at $N = 9$.
 \end{proof}
 
-\begin{remark}[Numerical illustrations at $N = 4$, $N = 5$, and $N = 9$]
-\label{rem:n459}
-Numerical experiments confirm how sharply hypotheses~(i) and (ii) of Theorem~\ref{thm:instability} govern local instability across small prime powers:
+\begin{remark}[Low-dimensional observations at $N = 4$ and $N = 5$]
+\label{rem:n45}
+The flat-minimizer hypothesis of Theorem~\ref{thm:instability} also illuminates numerical observations in dimensions $N = 4$ and $N = 5$ reported by Riccardi, Macchiavello, and Maccone \cite[Sec.~II]{Riccardi2017}:
 \begin{itemize}[leftmargin=2em]
-\item At $N = 4$ ($L = 5$), the standard stabilizer MUBs achieve $\Smin(\MUB_4) = \frac{7}{5}\ln 2 \approx 0.97040605$ on $40$ isolated minimizers, each having flat distributions $(\frac{1}{2}, \frac{1}{2}, 0, 0)$ in three MUBs and $(\frac{1}{4}, \frac{1}{4}, \frac{1}{4}, \frac{1}{4})$ in two MUBs, hence $Z(v) = 6 > 3$ zeros spanning $v^\perp$.
-Random Hermitian perturbations of all four non-computational bases exhibit strictly positive least-squares obstruction across all $40$ basins ($\min c_+ \approx 0.03825$) and strict violations $\Smin(U(\varepsilon)) - \frac{7}{5}\ln 2 \approx +6.63 \times 10^{-10}$ at $\varepsilon = 10^{-4}$ and $+1.11 \times 10^{-8}$ at $\varepsilon = 10^{-3}$.
-\item At $N = 9$ ($L = 10$), the Galois-field MUBs over $\mathbb{F}_9$ attain the exact Sanchez-Ruiz bound $\Smin(\MUB_9) = \ln 5 \approx 1.60943791$, so by Corollary~\ref{cor:sr} every global minimizer automatically has $5$ equal probabilities $\frac{1}{5}$ and $4$ zeros in each of the $10$ bases ($Z(v) = 40 > 8$).
-\item By contrast, at $N = 5$ ($L = 6$), the $300$ global minimizers of $\MUB_5$ (attaining $\Smin(\MUB_5) \approx 1.18440925 > \ln 3$) have unequal probabilities $(0.361803,\allowbreak 0.361803,\allowbreak 0.138197,\allowbreak 0.138197, 0)$ in five MUBs, violating hypothesis~(i); the first-order gradient matrix on $\mathrm{Herm}(5)^5$ has rank $96$ (leaving only the $24$-dimensional phase-gauge nullspace), so $\MUB_5$ is locally rigid against infinitesimal perturbations.
+\item At $N = 4$ ($L = 5$), standard stabilizer MUBs admit $40$ projective candidate states with flat distributions $(\frac{1}{2}, \frac{1}{2}, 0, 0)$ in three bases and $(\frac{1}{4}, \frac{1}{4}, \frac{1}{4}, \frac{1}{4})$ in two bases, yielding the upper bound $\Smin(\MUB_4) \le \frac{7}{5}\ln 2 \approx 0.970406$.
+If $\frac{7}{5}\ln 2$ is indeed the global minimum and all global minimizers are flat (as suggested numerically in \cite{Riccardi2017}), then Theorem~\ref{thm:instability} implies local instability; we do not supply a global optimality certificate at $N = 4$ here.
+\item By contrast, at $N = 5$ ($L = 6$), numerical searches in \cite{Riccardi2017} indicate minimal-entropy states of the standard $\MUB_5$ with $\Sbar_{\MUB_5} \approx 1.184409 > \ln 3$ and non-flat outcome probabilities $(0.361803,\allowbreak 0.361803,\allowbreak 0.138197,\allowbreak 0.138197, 0)$ in five bases.
+Because such states are non-flat, Theorem~\ref{thm:instability} does not apply, and whether $\MUB_5$ is a local or global maximizer of $\Smin$ remains open.
 \end{itemize}
-We present these $N = 4, 5, 9$ observations solely as illustrations; our unconditional refutations are Theorem~\ref{thm:n3} ($N = 3$) and Theorem~\ref{thm:asym} (all $N \ge 20{,}000$ and $N \ge 110{,}000$).
 \end{remark}
 
 \section{Unconditional Refutation of the Upper Bound and Width Conjectures for All Large Dimensions}
 \label{sec:asym}
 
-We now show that the upper-bound half of Conjecture~\ref{conj:prcpz1} and the width conjecture fail by an $O(1)$ asymptotic margin for \emph{every} complete set of MUBs (standard or non-standard) in all sufficiently large dimensions.
+We now show that the upper-bound half of Conjecture~\ref{conj:prcpz1} and the width conjecture fail by an $O(1)$ asymptotic margin for \emph{every} complete set of MUBs (standard or non-standard) in all sufficiently large dimensions admitting complete MUBs.
 
-\begin{lemma}[Universal MUB lower bounds on $\Smax$ and width $W$]
+\begin{lemma}[Universal MUB lower bounds and monotonicity of the harmonic gap]
 \label{lem:mub_universal}
 For every integer $N \ge 2$ and every complete set $U_{\MUB} = (U_0, \dots, U_N) \in \mathcal{U}(N)^{N+1}$ of $L = N + 1$ MUBs in $\C^N$,
 \begin{align}
@@ -706,15 +883,21 @@ For every integer $N \ge 2$ and every complete set $U_{\MUB} = (U_0, \dots, U_N)
 \Smin(U_{\MUB}) &\;\le\; \E_\psi[\Sbar_{U_{\MUB}}(\psi)] \;=\; H_N - 1 \;<\; \ln N - (1 - \gamma) + \frac{1}{2N},
 \label{eq:mub_smin_ub}
 \\
-W(U_{\MUB}) &\;\ge\; \frac{N}{N + 1}\ln N - (H_N - 1) \;>\; (1 - \gamma) - \frac{\ln N}{N + 1} - \frac{1}{2N},
+W(U_{\MUB}) &\;\ge\; g(N) \;:=\; \frac{N}{N + 1}\ln N - (H_N - 1) \;>\; (1 - \gamma) - \frac{\ln N}{N + 1} - \frac{1}{2N},
 \label{eq:mub_width_lb}
 \end{align}
 where $H_N := \sum_{k=1}^{N} \frac{1}{k}$ and $\gamma = \lim_{N\to\infty}(H_N - \ln N) \approx 0.5772156649$.
+Moreover, the exact gap $g(N)$ is strictly positive and strictly increasing for all integers $N \ge 4$.
 \end{lemma}
 
 \begin{proof}
 Evaluating $\Sbar_{U_{\MUB}}$ on any basis vector $\ket{e_{0,0}}$ of $U_0$ yields entropy $0$ in basis $U_0$ and entropy $\ln N$ in each of the remaining $N$ unbiased bases, giving $\Sbar_{U_{\MUB}}(e_{0,0}) = \frac{N}{N+1}\ln N$ and hence \eqref{eq:mub_smax_lb}.
 For any fixed unitary $U_m$, the Haar expectation of $H(U_m\ket{\psi})$ equals $H_N - 1 = \sum_{k=2}^{N} \frac{1}{k}$ \cite{Jones1990,JozsaRobbWootters1994}; averaging over $m = 0, \dots, N$ gives $\E_\psi[\Sbar_{U_{\MUB}}(\psi)] = H_N - 1$, and standard Euler-Maclaurin bounds give $\ln N + \gamma + \frac{1}{2N} - \frac{1}{12N^2} < H_N < \ln N + \gamma + \frac{1}{2N}$, proving \eqref{eq:mub_smin_ub} and \eqref{eq:mub_width_lb}.
+
+To prove strict monotonicity of $g(N)$ for $N \ge 4$, write $g(N) = (1 + \ln N - H_N) - \frac{\ln N}{N + 1}$.
+The first term is strictly increasing for all $N \ge 1$ because $(1 + \ln(N+1) - H_{N+1}) - (1 + \ln N - H_N) = \ln(1 + 1/N) - \frac{1}{N+1} > 0$ (as $u \mapsto \ln(1+u) - \frac{u}{1+u}$ vanishes at $0$ with derivative $\frac{u}{(1+u)^2} > 0$).
+The function $x \mapsto \frac{\ln x}{x + 1}$ has derivative $\frac{1 + 1/x - \ln x}{(x+1)^2}$, which is strictly negative for all $x \ge 4$ because $\ln 4 > \frac{5}{4} = 1 + \frac{1}{4}$ and $x \mapsto \ln x - 1 - 1/x$ is increasing.
+Hence $g(N)$ is strictly increasing for all integers $N \ge 4$, and exact rational-interval arithmetic confirms $g(4) = \frac{4}{5}\ln 4 - \frac{13}{12} > 0.0257 > 0$.
 \end{proof}
 
 To bound $\Smax(U_{\Haar})$ and $\Smin(U_{\Haar})$ for $L = N + 1$ independent Haar-random orthonormal bases with completely explicit non-asymptotic constants, we introduce a $C^1$-smooth truncated entropy spline.
@@ -784,26 +967,26 @@ By Popoviciu's inequality, $\Var_p(\psi'_\delta) \le \frac{1}{4}(\ln(1/\delta) +
 \label{thm:asym}
 Let $U_{\Haar} = (U_0, \dots, U_N)$ be $L = N + 1$ independent Haar-random unitary matrices in $\mathcal{U}(N)$.
 \begin{enumerate}[label=(\alph*),leftmargin=2em]
-\item \textbf{Asymptotic concentration:} There exists an absolute constant $C > 0$ such that for all $N \ge 3$, with probability at least $1 - e^{-N}$,
+\item \textbf{Asymptotic concentration:} For every integer $N \ge 3$, with probability at least $1 - e^{-N}$,
 \begin{equation}
 \label{eq:haar_conc}
-\max_{\ket{\psi} \in \CP^{N-1}} \bigl|\Sbar_{U_{\Haar}}(\psi) - (H_N - 1)\bigr| \;\le\; C\,\frac{(\ln N)^{3/2}}{\sqrt{N}}.
+\max_{\ket{\psi} \in \CP^{N-1}} \bigl|\Sbar_{U_{\Haar}}(\psi) - (H_N - 1)\bigr| \;\le\; 34\,\frac{(\ln N)^{3/2}}{\sqrt{N}}.
 \end{equation}
-Consequently, $W(U_{\Haar}) \le 2 C (\ln N)^{3/2}/\sqrt{N} \to 0$ as $N \to \infty$, whereas every complete set of MUBs satisfies $\Smax(U_{\MUB}) - (H_N - 1) \to 1 - \gamma \approx 0.422784$ and $\liminf_{N\to\infty} W(U_{\MUB}) \ge 1 - \gamma$.
+Consequently, $W(U_{\Haar}) \le 68(\ln N)^{3/2}/\sqrt{N} \to 0$ as $N \to \infty$, whereas along any sequence of dimensions $N$ admitting complete sets of MUBs $U_{\MUB}$, we have $\Smax(U_{\MUB}) - (H_N - 1) \to 1 - \gamma \approx 0.422784$ and $\liminf W(U_{\MUB}) \ge 1 - \gamma$.
 \item \textbf{Explicit non-asymptotic threshold for Conjecture~\ref{conj:prcpz1}(b):}
 For every integer $N \ge N_0 := 20{,}000$, with probability strictly greater than $1 - e^{-5460}$, the independent Haar-random collection $U_{\Haar}$ satisfies
 \begin{equation}
 \label{eq:n0_refute}
 \Smax(U_{\Haar}) \;<\; \frac{N}{N + 1}\ln N \;\le\; \Smax(U_{\MUB})
 \end{equation}
-for every complete set of MUBs $U_{\MUB}$ in $\C^N$. In particular, Conjecture~\ref{conj:prcpz1}(b) is false in every prime-power dimension $N = p^k \ge 20{,}000$.
+for every complete set of MUBs $U_{\MUB}$ in $\C^N$ (whenever one exists). In particular, Conjecture~\ref{conj:prcpz1}(b) is false in every prime-power dimension $N = p^k \ge 20{,}000$.
 \item \textbf{Explicit non-asymptotic threshold for the width conjecture:}
 For every integer $N \ge N_1 := 110{,}000$, with probability strictly greater than $1 - e^{-1206}$, the independent Haar-random collection $U_{\Haar}$ satisfies
 \begin{equation}
 \label{eq:n1_refute}
 W(U_{\Haar}) \;<\; \frac{N}{N + 1}\ln N - (H_N - 1) \;\le\; W(U_{\MUB})
 \end{equation}
-for every complete set of MUBs $U_{\MUB}$ in $\C^N$.
+for every complete set of MUBs $U_{\MUB}$ in $\C^N$ (whenever one exists).
 \end{enumerate}
 \end{theorem}
 
@@ -811,7 +994,7 @@ for every complete set of MUBs $U_{\MUB}$ in $\C^N$.
 Fix $N \ge 3$ and $\delta \in (0, 1)$, and set $\bar{G}_\delta(\psi) := \frac{1}{N+1}\sum_{m=0}^{N} G_\delta(U_m \psi)$, where $G_\delta$ is the $C^1$ spline of Lemma~\ref{lem:spline} with geodesic Lipschitz constant $L_\delta = \ln(1/\delta) + 2$.
 For any fixed unit vector $\psi \in S^{2N-1}$, the vectors $z^{(m)} := U_m \psi$ ($m = 0, \dots, N$) are i.i.d.\ uniform on $S^{2N-1}$.
 On the unit sphere $S^{2N-1}$ ($2N \ge 6$), the Ricci curvature equals $2N - 2$, so by the Bakry-Emery / Mueller-Weissler logarithmic Sobolev inequality \cite{MuellerWeissler1982,BakryEmery1985,Ledoux2001}, every smooth function $f$ on $S^{2N-1}$ satisfies $\mathrm{Ent}_\sigma(f^2) \le \frac{2}{\rho}\int_{S^{2N-1}} \|\nabla_{\mathbb{S}} f\|_2^2\,d\sigma$ with $\rho := 2N - 2$.
-By Herbst's argument applied to $G_\delta$ (with $\|\nabla_{\mathbb{S}} G_\delta\|_2 \le L_\delta$ by Lemma~\ref{lem:spline}(b)), for every $\lambda \in \R$,
+By smooth approximation on the compact sphere and Herbst's argument applied to $G_\delta$ (with $\|\nabla_{\mathbb{S}} G_\delta\|_2 \le L_\delta$ by Lemma~\ref{lem:spline}(b)), for every $\lambda \in \R$,
 \begin{equation*}
 \E\bigl[e^{\lambda (G_\delta(z^{(m)}) - \E[G_\delta])}\bigr] \;\le\; \exp\!\left(\frac{\lambda^2 L_\delta^2}{2\rho}\right) \;=\; \exp\!\left(\frac{\lambda^2 L_\delta^2}{4(N - 1)}\right).
 \end{equation*}
@@ -836,8 +1019,11 @@ By a union bound over $\mathcal{N}_\eta$ and \eqref{eq:pointwise_tail}, for any 
 \;\le\; \left(1 + \frac{2}{\eta}\right)^{2N} \exp\!\left(-\frac{(N^2 - 1)\, s^2}{L_\delta^2}\right),
 \end{equation}
 and the simultaneous two-sided event $\max_\psi |\bar{G}_\delta(\psi) - \E[\bar{G}_\delta]| \ge t$ has probability at most twice the right-hand side of \eqref{eq:uniform_tail}.
-Moreover, by Lemma~\ref{lem:spline}(a), $\bar{G}_\delta(\psi) \le \Sbar_{U_{\Haar}}(\psi) \le \bar{G}_\delta(\psi) + \frac{N\delta}{6}$ pointwise and $\E[\bar{G}_\delta] \le \E[\Sbar_{U_{\Haar}}] = H_N - 1$, which implies:
+Moreover, by Lemma~\ref{lem:spline}(a), both $\Sbar_{U_{\Haar}}(\psi) - \bar{G}_\delta(\psi)$ and $(H_N - 1) - \E[\bar{G}_\delta]$ lie in $[0, \frac{N\delta}{6}]$, which implies:
 \begin{align}
+\bigl|\Sbar_{U_{\Haar}}(\psi) - (H_N - 1)\bigr| &\;\le\; \bigl|\bar{G}_\delta(\psi) - \E[\bar{G}_\delta]\bigr| + \frac{N\delta}{6},
+\label{eq:twosided_shift}
+\\
 \Smax(U_{\Haar}) - (H_N - 1) &\;\le\; \max_\psi\bigl(\bar{G}_\delta(\psi) - \E[\bar{G}_\delta]\bigr) + \frac{N\delta}{6},
 \label{eq:smax_shift}
 \\
@@ -847,14 +1033,31 @@ W(U_{\Haar}) &\;\le\; \max_\psi\bigl(\bar{G}_\delta(\psi) - \E[\bar{G}_\delta]\b
 
 \smallskip
 \noindent\textbf{Part (a).}
-Setting $\delta = 1/N^2$ gives $N\delta/6 = 1/(6N)$, $L_\delta = 2\ln N + 2$, and choosing $t = C_0 (\ln N)^{3/2}/\sqrt{N}$ with $\alpha = 1/2$ makes the exponent $\frac{(N^2-1)s^2}{L_\delta^2} - 2N\ln(1+2/\eta) - \ln 2 \ge N$ for a suitable absolute constant $C_0$, yielding \eqref{eq:haar_conc}.
+Consider first $N \ge 10^4$, and choose $\delta = N^{-2}$ (so $\frac{N\delta}{6} = \frac{1}{6N}$ and $L_\delta = 2\ln N + 2 \le 4\ln N$), $\alpha = \frac{1}{2}$, and $t = 12(\ln N)^{3/2}/\sqrt{N}$ (so $s = 6(\ln N)^{3/2}/\sqrt{N}$).
+Then
+\begin{equation*}
+\eta \;=\; \frac{6(\ln N)^{3/2}}{(101/100)\sqrt{N}(2\ln N + 2)}
+\;=\; \frac{300}{101}\sqrt{\frac{\ln N}{N}}\cdot\frac{\ln N}{\ln N + 1}
+\;<\; \frac{1}{10}
+\end{equation*}
+for all $N \ge 10^4$ (since $x \mapsto \frac{\ln x}{x}$ decreases for $x > e$ and $\eta < 0.091$ at $N = 10^4$, certified in \texttt{verify/\allowbreak verify\_zero\_float.py}).
+Similarly, $1 + \frac{2}{\eta} = 1 + \frac{202}{300}\sqrt{\frac{N}{\ln N}}(1 + \frac{1}{\ln N}) < \sqrt{N}$ for all $N \ge 10^4$, so $\ln 2 + 2N\ln(1 + 2/\eta) \le \ln 2 + N\ln N$.
+Meanwhile, since $L_\delta \le 4\ln N$, the pointwise exponent satisfies
+\begin{equation*}
+\frac{(N^2 - 1) s^2}{L_\delta^2} \;\ge\; \frac{9}{4}(1 - N^{-2}) N\ln N.
+\end{equation*}
+Subtracting $\ln 2 + N\ln N$ leaves at least $1.24 N\ln N - \ln 2 > N$ for all $N \ge 10^4$, so \eqref{eq:uniform_tail} and \eqref{eq:twosided_shift} give $\max_\psi|\Sbar_{U_{\Haar}}(\psi) - (H_N - 1)| \le 12(\ln N)^{3/2}/\sqrt{N} + \frac{1}{6N} < 34(\ln N)^{3/2}/\sqrt{N}$ with probability at least $1 - e^{-N}$.
+For $3 \le N < 10^4$, deterministically $0 \le \Sbar_{U_{\Haar}}(\psi) \le \ln N$ and $0 < H_N - 1 < \ln N$, so $|\Sbar_{U_{\Haar}}(\psi) - (H_N - 1)| \le \ln N$ holds with probability $1$.
+Because $x \mapsto \sqrt{x/\ln x}$ is strictly increasing on $[3, 10^4]$ and $\sqrt{10^4 / \ln 10^4} < 33 < 34$, we have $\ln N \le 34(\ln N)^{3/2}/\sqrt{N}$ for all $3 \le N < 10^4$ as well, proving \eqref{eq:haar_conc} for every integer $N \ge 3$.
+The MUB limit $\Smax(U_{\MUB}) - (H_N - 1) \to 1 - \gamma$ follows by squeezing $\frac{N}{N+1}\ln N \le \Smax(U_{\MUB}) \le \ln N$ against Lemma~\ref{lem:mub_universal}.
 
 \smallskip
 \noindent\textbf{Part (b) ($N \ge N_0 = 20{,}000$).}
 Choose $\delta = \frac{1}{5N}$ (so $\frac{N\delta}{6} = \frac{1}{30}$ and $L_\delta(N) = \ln(5N) + 2$), $\alpha = \frac{1}{20}$, and $g_0 := \frac{388}{1000}$.
-By Lemma~\ref{lem:mub_universal}, for every $N \ge 20{,}000$ the available gap between the MUB basis bound and $H_N - 1 + \frac{1}{30}$ is strictly increasing in $N$ and satisfies
+By Lemma~\ref{lem:mub_universal}, the exact gap $g(N) = \frac{N}{N+1}\ln N - (H_N - 1)$ is strictly increasing for all $N \ge 4$, so for every $N \ge N_0 = 20{,}000$,
 \begin{equation*}
-\frac{N}{N+1}\ln N - (H_N - 1) - \frac{1}{30}
+g(N) - \frac{1}{30}
+\;\ge\; g(N_0) - \frac{1}{30}
 \;>\; (1 - \gamma) - \frac{\ln N_0}{N_0 + 1} - \frac{1}{2N_0} - \frac{1}{30}
 \;>\; g_0 \;=\; \frac{388}{1000}.
 \end{equation*}
@@ -863,9 +1066,8 @@ By \eqref{eq:uniform_tail} and \eqref{eq:smax_shift}, the failure probability of
 \begin{equation*}
 F_0(N) \;:=\; \frac{(N^2 - 1) s_0^2}{L_\delta(N)^2} - 2N\ln\bigl(110\, L_\delta(N)\bigr).
 \end{equation*}
-Exact rational-interval certification (\texttt{verify/\allowbreak verify\_zero\_float.py}) verifies $F_0(N_0) > 5460.92 + \ln 2 > 5460$.
-To verify $F_0(N) > 0$ for all $N \ge N_0$, write $M_0(N) := F_0(N)/N = \frac{N - 1/N}{L_\delta(N)^2} s_0^2 - 2\ln(110 L_\delta(N))$.
-Since $L_\delta'(N) = 1/N$ and $L_\delta(N) > 13$,
+Exact rational-interval certification (\texttt{verify/\allowbreak verify\_zero\_float.py}) enforces $F_0(N_0) - \ln 2 > 5460.92$, whence $F_0(N_0) > 5460.92 + \ln 2 > 5460$.
+Writing $M_0(N) := F_0(N)/N = \frac{N - 1/N}{L_\delta(N)^2} s_0^2 - 2\ln(110 L_\delta(N))$ and using $L_\delta'(N) = 1/N$, $L_\delta(N) > 13$,
 \begin{equation*}
 \begin{aligned}
 M_0'(N) &\;=\; \frac{(1 + 1/N^2)L_\delta - 2(1 - 1/N^2)}{L_\delta^3}\,s_0^2 - \frac{2}{N L_\delta} \\
@@ -873,41 +1075,43 @@ M_0'(N) &\;=\; \frac{(1 + 1/N^2)L_\delta - 2(1 - 1/N^2)}{L_\delta^3}\,s_0^2 - \f
 \;=\; \frac{N(L_\delta - 2)s_0^2 - 2 L_\delta^2}{N L_\delta^3} \;>\; 0,
 \end{aligned}
 \end{equation*}
-because $N(L_\delta - 2)/L_\delta^2$ is strictly increasing for $L_\delta > 4$ and at $N = N_0$ exact interval arithmetic confirms $N_0(L_\delta(N_0) - 2)s_0^2 > 2 L_\delta(N_0)^2$.
+because $\frac{d}{dN}\bigl(\frac{N(L_\delta - 2)}{L_\delta^2}\bigr) = \frac{L_\delta^2 - 3L_\delta + 4}{L_\delta^3} > 0$ for all $L_\delta > 0$, and at $N = N_0$ exact interval arithmetic certifies $N_0(L_\delta(N_0) - 2)s_0^2 - 2 L_\delta(N_0)^2 > 30{,}919 > 0$.
 Hence $F_0(N) = N M_0(N) \ge N_0 M_0(N_0) > 5460$ for every integer $N \ge 20{,}000$.
 
 \smallskip
 \noindent\textbf{Part (c) ($N \ge N_1 = 110{,}000$).}
 Choose $\delta = \frac{3}{20N}$ (so $\frac{N\delta}{6} = \frac{1}{40}$ and $L_\delta(N) = \ln(20N/3) + 2$), $\alpha = \frac{1}{25}$, and $h_1 := \frac{1985}{10000}$.
-For all $N \ge N_1 = 110{,}000$, $\frac{1}{2}(\frac{N}{N+1}\ln N - (H_N - 1) - \frac{1}{40}) > h_1$.
+By Lemma~\ref{lem:mub_universal}, for all $N \ge N_1 = 110{,}000$, $\frac{1}{2}(g(N) - \frac{1}{40}) \ge \frac{1}{2}(g(N_1) - \frac{1}{40}) > h_1$.
 Setting $t = h_1$, $s_1 = \frac{24}{25} h_1$, and $\eta(N) = \frac{\alpha h_1}{(101/100)L_\delta(N)}$, we have $L_\delta(N) > 15$, $\eta(N) < 10^{-2}$, and $1 + 2/\eta(N) < 260\, L_\delta(N)$.
 By the two-sided bound in \eqref{eq:uniform_tail} and \eqref{eq:width_shift}, the failure probability of \eqref{eq:n1_refute} is at most $\exp(-F_1(N))$, where $F_1(N) := \frac{(N^2-1)s_1^2}{L_\delta(N)^2} - 2N\ln(260 L_\delta(N)) - \ln 2$.
-Exact rational-interval arithmetic certifies $F_1(N_1) > 1206.40 > 1206$ and $N_1(L_\delta(N_1) - 2)s_1^2 > 2 L_\delta(N_1)^2$, so $F_1(N)/N$ is strictly increasing and $F_1(N) > 1206$ for every integer $N \ge 110{,}000$.
+Exact rational-interval arithmetic enforces $F_1(N_1) > 1206.40 > 1206$ and $N_1(L_\delta(N_1) - 2)s_1^2 - 2 L_\delta(N_1)^2 > 53{,}465 > 0$; since differentiating $-\ln 2 / N$ adds $+\ln 2 / N^2 > 0$, $F_1(N)/N$ is strictly increasing and $F_1(N) > 1206$ for every integer $N \ge 110{,}000$.
 \end{proof}
 
-\subsection{Finite-Dimension Empirical Crossover}
+\subsection{Finite-Dimension Empirical Illustration}
 \label{sec:finite_n}
 
-Although Theorem~\ref{thm:asym} guarantees unconditional refutation of Conjecture~\ref{conj:prcpz1}(b) for all $N \ge 20{,}000$ via an elementary union bound, the crossover occurs much earlier in practice.
-Table~\ref{tab:finite_n} and Figure~\ref{fig:asym} report reproducible seeded ($42$) Haar-random $(N+1)$-tuples for odd primes $N \in \{3, 5, 7, 11, 13, 17, 23, 29\}$ computed by \texttt{verify/\allowbreak hp\_check.py}: already at $N = 17$, a single unoptimized Haar-random draw achieves $\Smax(U_{\Haar}) \approx 2.658430 < 2.675813 = \frac{17}{18}\ln 17 \le \Smax(\MUB_{17})$.
+Although Theorem~\ref{thm:asym} guarantees unconditional refutation of Conjecture~\ref{conj:prcpz1}(b) for all $N \ge 20{,}000$ via an elementary union bound, numerical experiments suggest that typical Haar-random maxima fall below the MUB basis bound at much smaller dimensions.
+Table~\ref{tab:finite_n} and Figure~\ref{fig:asym} report reproducible seeded ($42$) Haar-random $(N+1)$-tuples for eight odd primes $N \in \{3, 5, 7, 11, 13, 17, 23, 29\}$ computed by \texttt{verify/\allowbreak hp\_check.py} using $4{,}000$ random pure states and $8$ analytic-gradient BFGS restarts.
+Because maximizing over random states and local optimization trajectories yields a candidate lower bound $\widehat{S}_{\max}(U_{\Haar}) \le \Smax(U_{\Haar})$ and an empirical underestimate $\widehat{W}(U_{\Haar}) \le W(U_{\Haar})$, observing $\widehat{S}_{\max}(U_{\Haar}) < \frac{N}{N+1}\ln N$ for the tested draws at $N \in \{17, 23, 29\}$ provides empirical evidence consistent with an early crossover, \emph{not} a proof that any particular draw beats MUBs or that crossover holds for every $N \ge 17$.
+All rigorous upper-bound and width refutations in this paper rest solely on Theorem~\ref{thm:asym}.
 
 \begin{table}[t]
 \centering
-\caption{Finite-dimension comparison of the universal MUB lower bounds $\Smax(U_{\MUB}) \ge \frac{N}{N+1}\ln N$ and $W(U_{\MUB}) \ge \frac{N}{N+1}\ln N - (H_N - 1)$ against a single seeded Haar-random $(N+1)$-tuple of bases (from \texttt{verify/\allowbreak hp\_check.py}). All numbers are illustrative numerical optimizations; exact proof holds for all $N \ge 20{,}000$ and $N \ge 110{,}000$ by Theorem~\ref{thm:asym}.}
+\caption{Finite-dimension comparison of the universal MUB lower bounds $\Smax(U_{\MUB}) \ge \frac{N}{N+1}\ln N$ and $W(U_{\MUB}) \ge \frac{N}{N+1}\ln N - (H_N - 1)$ against heuristic candidate bounds $\widehat{S}_{\max}(U_{\Haar}) \le \Smax(U_{\Haar})$ and $\widehat{W}(U_{\Haar}) \le W(U_{\Haar})$ from a single seeded Haar-random draw ($4{,}000$ states and $8$ analytic-gradient BFGS restarts in \texttt{verify/\allowbreak hp\_check.py}). These heuristic values are empirical illustrations only; rigorous refutation is established for all $N \ge 20{,}000$ and $N \ge 110{,}000$ by Theorem~\ref{thm:asym}.}
 \label{tab:finite_n}
 \small
 \begin{tabular}{@{}rrrrrr@{}}
 \toprule
-$N$ & $H_N - 1$ & $\frac{N}{N+1}\ln N$ & Sampled $\Smax(U_{\Haar})$ & MUB width LB & Sampled $W(U_{\Haar})$ \\
+$N$ & $H_N - 1$ & $\frac{N}{N+1}\ln N$ & Heuristic $\widehat{S}_{\max}(U_{\Haar})$ & MUB width LB & Heuristic $\widehat{W}(U_{\Haar})$ \\
 \midrule
 3  & 0.833333 & 0.823959 & 1.048130 & $-0.009374$ & 0.542860 \\
 5  & 1.283333 & 1.341198 & 1.549474 &  0.057865 & 0.699206 \\
 7  & 1.592857 & 1.702671 & 1.837505 &  0.109814 & 0.644459 \\
-11 & 2.019877 & 2.198071 & 2.263509 &  0.178193 & 0.626962 \\
-13 & 2.180134 & 2.381739 & 2.411461 &  0.201605 & 0.611615 \\
-17 & 2.439553 & 2.675813 & \textbf{2.658430} &  0.236260 & 0.566338 \\
-23 & 2.734292 & 3.004849 & \textbf{2.922756} &  0.270557 & 0.472956 \\
-29 & 2.961654 & 3.255053 & \textbf{3.137390} &  0.293399 & 0.432570 \\
+11 & 2.019877 & 2.198071 & 2.263509 &  0.178193 & 0.628100 \\
+13 & 2.180134 & 2.381739 & 2.411620 &  0.201605 & 0.613205 \\
+17 & 2.439553 & 2.675813 & \textbf{2.666462} &  0.236260 & 0.574371 \\
+23 & 2.734292 & 3.004849 & \textbf{2.933631} &  0.270557 & 0.486305 \\
+29 & 2.961654 & 3.255053 & \textbf{3.151620} &  0.293399 & 0.455125 \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -915,55 +1119,57 @@ $N$ & $H_N - 1$ & $\frac{N}{N+1}\ln N$ & Sampled $\Smax(U_{\Haar})$ & MUB width 
 \begin{figure}[t]
 \centering
 \includegraphics[width=\linewidth]{figures/fig3_asymptotic_width.pdf}
-\caption{Asymptotic separation between complete MUBs and independent Haar-random bases (Theorem~\ref{thm:asym}): (a) upper-bound deficit $\ln N - \Smax$ showing single Haar draws beating MUBs for $N \ge 17$; (b) entropy width $W(U) = \Smax - \Smin$ showing the universal MUB floor $1 - \gamma \approx 0.4228$ vs.\ vanishing Haar width and certified thresholds $N_0 = 20{,}000$, $N_1 = 110{,}000$.}
+\caption{Empirical finite-$N$ comparison and certified asymptotic separation between complete MUBs and independent Haar-random bases (Theorem~\ref{thm:asym}): (a) heuristic deficit $\ln N - \widehat{S}_{\max}(U_{\Haar})$ across eight tested primes $N \le 29$ vs.\ the MUB basis ceiling $\frac{\ln N}{N+1}$; (b) entropy width showing the universal MUB lower bound $\frac{N}{N+1}\ln N - (H_N - 1) \to 1 - \gamma \approx 0.4228$, tested heuristic Haar widths $\widehat{W}$ ($N \le 29$), and the certified thresholds $N_0 = 20{,}000$, $N_1 = 110{,}000$.}
 \label{fig:asym}
 \end{figure}
 
 \section{Discussion and Remaining Open Directions}
 \label{sec:discussion}
 
-Our results draw a sharp boundary between qubits ($N = 2$) and higher prime-power dimensions ($N = p^k \ge 3$):
+Our results establish a sharp contrast between qubits ($N = 2$) and higher prime-power dimensions, while clearly delimiting which dimension-by-dimension questions remain open:
 \begin{itemize}[leftmargin=2em]
-\item \textbf{Conjecture~\ref{conj:prcpz1} is completely resolved:} true with uniqueness at $N = 2$ (Theorem~\ref{thm:n2}), false for the lower bound already at $N = 3$ (Theorem~\ref{thm:n3}) and in every finite flat-minimizer MUB dimension with $Z(v) > N - 1$ (Theorem~\ref{thm:instability}), and false for the upper bound and width in every prime-power dimension $N \ge 20{,}000$ and $N \ge 110{,}000$ respectively (Theorem~\ref{thm:asym}), with numerical crossover already at $N = 17$.
-\item \textbf{Conjecture~\ref{conj:prcpz2} (variance):} proved unconditionally with quantitative stability at $N = 2$ (Theorem~\ref{thm:n2}(d)).
-In higher dimensions $N \ge 3$, complete MUBs retain a major statistical advantage over independent Haar-random bases in variance (empirically $\Var_\psi(\Sbar_{\MUB}) \ll \Var_\psi(\Sbar_{\Haar})$ across $N = 3, \dots, 29$, reflecting their complex projective $2$-design cancellation of quadratic fluctuations), and determining whether Conjecture~\ref{conj:prcpz2} holds globally for all $N = p^k \ge 3$ remains an intriguing open problem.
+\item \textbf{Conjecture~\ref{conj:prcpz1} is refuted as a universal statement:} it holds with uniqueness and explicit quantitative stability at $N = 2$ (Theorem~\ref{thm:n2}), fails for the lower bound at $N = 3$ (Theorem~\ref{thm:n3}), at $N = 9$ (Corollary~\ref{cor:sr}(b)), and for any complete MUB in dimension $N \ge 3$ whose global minimizers are all flat (Theorem~\ref{thm:instability}), and fails for the upper bound and width in every dimension admitting complete MUBs with $N \ge 20{,}000$ and $N \ge 110{,}000$ respectively (Theorem~\ref{thm:asym}).
+Determining the exact dimension-by-dimension classification in intermediate prime-power dimensions (for instance, upper-bound optimality at $N = 3$, lower-bound optimality at $N = 4$ and $N = 5$, and the sharpest threshold dimensions below $20{,}000$ and $110{,}000$) remains open.
+\item \textbf{Conjecture~\ref{conj:prcpz2} (Haar variance):} proved unconditionally with explicit quantitative stability $\Delta\Var \ge \frac{1}{108} D(U)$ at $N = 2$ (Theorem~\ref{thm:n2}(d)).
+Establishing or refuting Conjecture~\ref{conj:prcpz2} in dimensions $N \ge 3$ admitting complete sets of MUBs is left outside the proved scope of the present paper (see \cite{PRCPZ2015} for the analytical proof of zero variance for the Tsallis-$2$ entropy and low-dimensional numerical observations for Shannon entropy).
 \end{itemize}
 
 \appendix
 \section{Verification Architecture, Script Coverage, and Reproducibility}
 \label{app:repro}
 
-All algebraic certificates, high-precision evaluations, adversarial tests, figures, and Lean~4 formal proofs are publicly archived under the MIT license at:
+All algebraic certificates, high-precision evaluations, adversarial tests, figures, and Lean~4 formalizations are publicly archived under the MIT license at:
 \begin{center}
 \url{https://github.com/lluiseriksson/mub-certainty-uncertainty-resolution}
 \end{center}
-To prevent any ambiguity between exact proof certificates and numerical illustrations, Table~\ref{tab:coverage} separates the exact verification scope of each software layer.
+To prevent any ambiguity between machine-checked algebraic certificates, numerical illustrations, and analytical proofs in the text, Table~\ref{tab:coverage} records the exact verification scope of each software layer.
 
 \begin{table}[ht]
 \centering
-\caption{Exact verification coverage across the five repository layers.}
+\caption{Exact verification coverage across the five repository layers. Analytic convergence, entropy minimization on $\CP^{N-1}$, asymptotic expansions, derivative monotonicity for all $N \ge N_0, N_1$, and probabilistic concentration are proved analytically in Sections~\ref{sec:n2} to \ref{sec:asym}; the software layers verify the discrete algebraic identities, rational-interval endpoints, and numerical illustrations listed below.}
 \label{tab:coverage}
 \footnotesize
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{4.6cm}>{\raggedright\arraybackslash}p{2.7cm}>{\raggedright\arraybackslash}p{7.5cm}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{4.4cm}>{\raggedright\arraybackslash}p{2.8cm}>{\raggedright\arraybackslash}p{7.6cm}@{}}
 \toprule
 Layer / File & Arithmetic & Exact Scope Verified \\
 \midrule
-\texttt{verify/\allowbreak verify\_zero\_float.py} & Exact $\Q$, $\Q(\sqrt{3}, i)$, rational intervals; AST $(0,0,0)$ &
-Thm.~\ref{thm:n2}: Legendre telescoping $c_1,\dots,c_{20}$, tail sum $1/6$, margins $5/96 - 1/96 = 1/24$ and $1/108$, AM-HM SOS identity.
-Thm.~\ref{thm:n3}: exact unitarity and MUB check for $\MUB_3$, probabilities $\{\frac{1}{2},\frac{1}{2},0\}$ and $B^\dagger B = 2I_2$ for all $9$ states in $\mathcal{M}_3$, exact residuals $\alpha_m^2$, $c_3 \in \{\frac{1}{12}, \frac{1}{3}\}$, $\sum (\delta_m^{(1)})^2 \in \{\frac{1}{8}, \frac{1}{2}\}$, $K_3 = (\ln 432 - 4)/96 > 0$.
-Thm.~\ref{thm:asym}: rational-interval certification of $|h(u_*)| < 1659/10000 < 1/6$, $\gamma$, and $F_0(20{,}000) > 5460.92$, $F_1(110{,}000) > 1206.40$ plus derivative monotonicity. \\
+\texttt{verify/\allowbreak verify\_zero\_float.py} & Exact $\Q$, $\Q(\sqrt{3}, i)$, outward rational intervals; AST $(0,0,0)$ &
+Thm.~\ref{thm:n2}: Legendre telescoping for $m = 1,\dots,20$, partial sum identity vs.\ infinite tail $1/6$, rational margins $\frac{5}{96}-\frac{1}{96}=\frac{1}{24}$, $\frac{1}{108}$, stability constants $\frac{1}{9}, \frac{1}{45}, \frac{2}{15}$, and representative rational AM-HM checks.
+Thm.~\ref{thm:n3}: exact unitarity and MUB check for $\MUB_3$, scaled $\Q(\sqrt{3}, i)$ verification of all $9$ states in $\mathcal{M}_3$ ($B^\dagger B = 2I_2$, $\alpha_m^2$, $c_3 \in \{\frac{1}{12}, \frac{1}{3}\}$, $\sum (\delta_m^{(1)})^2 \in \{\frac{1}{8}, \frac{1}{2}\}$), outward enclosure of $K_3 = (\ln 432 - 4)/96 > 0$.
+Cor.~\ref{cor:sr}(b): exact unitarity and pairwise MUB check for all $10$ bases of $\MUB_9$ plus scaled witness $\sqrt{5}\ket{v_9}$ over $\Q(\sqrt{3}, i)$ and $g(4) > 0$.
+Thm.~\ref{thm:asym}: outward rational intervals for $|h(u_*)| < 1659/10000 < 1/6$, $\gamma$, $C = 34$ split inequalities at $N = 10^4$, and endpoint inequalities $F_0(20{,}000) - \ln 2 > 5460.92$, $F_1(110{,}000) > 1206.40$, and endpoint derivative positivity. \\
 \midrule
-\texttt{verify/\allowbreak hp\_check.py} & 55-digit \texttt{mpmath} + seeded \texttt{scipy} &
-Quadrature check of $c_1,\dots,c_6$ (error $< 5.1 \times 10^{-57}$), exact $N=2$ constants ($\Smin = 0.4620981204$, $\Smax = 0.5157067365$, $\Delta\Sbar = 0.0128815678$), 55-digit evaluation of Table~\ref{tab:n3}, and reproducible seeded finite-$N$ Table~\ref{tab:finite_n} ($N = 3,\dots,29$). \\
+\texttt{verify/\allowbreak hp\_check.py} & 55-digit \texttt{mpmath} + analytic-gradient \texttt{scipy} BFGS &
+Quadrature check of $c_1,\dots,c_6$ (error $< 5.1 \times 10^{-57}$), 55-digit $N=2$ constants ($\Smin = 0.4620981204$, $\Smax = 0.5157067365$, $\Delta\Sbar = 0.0128815678$), 55-digit Newton-refined local candidates in Table~\ref{tab:n3} (chart gradient norm $< 10^{-35}$), and reproducible seeded heuristic Table~\ref{tab:finite_n} ($N = 3,\dots,29$). \\
 \midrule
 \texttt{tests/\allowbreak test\_adversarial.py} & \texttt{pytest -W error} &
-8 positive and adversarial red controls (AST $(0,0,0)$ check, AM-HM strict gap, single-phase $D_t = \mathrm{diag}(1,e^{it},1)$ failure control on $\ket{0}-\ket{2}$, domain rejection of $\ln(\le 0)$, cross-check of JSON certificates). \\
+11 positive and adversarial red controls (AST $(0,0,0)$ check, outward floor/ceil containment, AM-HM strict gap, single-phase $D_t = \mathrm{diag}(1,e^{it},1)$ failure control on $\ket{0}-\ket{2}$, $\MUB_9$ sign-flipped witness failure control, $\ln(\le 0)$ rejection, analytic-gradient finite-difference check, strict JSON interval containment). \\
 \midrule
 \texttt{lean/\allowbreak MubCertainty/\allowbreak Main.lean} & Lean 4.36.0 \texttt{Init}-only (\texttt{Int}, \texttt{Q}, \texttt{Z3I}) &
-Machine-checked proofs of \texttt{am\_\allowbreak hm\_\allowbreak three\_\allowbreak identity}, \texttt{am\_\allowbreak hm\_\allowbreak three\_\allowbreak nonneg}, \texttt{am\_\allowbreak hm\_\allowbreak three\_\allowbreak eq\_\allowbreak iff}, \texttt{legendre\_\allowbreak telescoping\_\allowbreak num}, \texttt{legendre\_\allowbreak telescoping\_\allowbreak den}, \texttt{n2\_\allowbreak variance\_\allowbreak stability\_\allowbreak constants}, \texttt{mub3\_\allowbreak unitary\_\allowbreak and\_\allowbreak unbiased}, \texttt{n3\_\allowbreak pair01\_\allowbreak tight\_\allowbreak frame\_\allowbreak and\_\allowbreak obstruction}, \texttt{n3\_\allowbreak pair12\_\allowbreak tight\_\allowbreak frame\_\allowbreak and\_\allowbreak obstruction}, and \texttt{theorem2\_\allowbreak and\_\allowbreak theorem4\_\allowbreak rational\_\allowbreak identities}. Compiled with \texttt{warningAsError = true}, zero \texttt{sorry}/\texttt{admit}/\texttt{native\_decide}, and standard axioms $\subseteq \{\texttt{propext}, \texttt{Quot.sound}\}$ audited by \texttt{AuditAxioms.lean}. \\
+Machine-checked algebraic declarations: \texttt{am\_\allowbreak hm\_\allowbreak three\_\allowbreak identity}, \texttt{am\_\allowbreak hm\_\allowbreak three\_\allowbreak nonneg}, \texttt{am\_\allowbreak hm\_\allowbreak three\_\allowbreak eq\_\allowbreak iff} (over positive integers), \texttt{legendre\_\allowbreak telescoping\_\allowbreak num}, \texttt{legendre\_\allowbreak telescoping\_\allowbreak den}, \texttt{n2\_\allowbreak variance\_\allowbreak stability\_\allowbreak constants}, \texttt{mub3\_\allowbreak unitary\_\allowbreak and\_\allowbreak unbiased}, \texttt{n3\_\allowbreak pair01\_\allowbreak tight\_\allowbreak frame\_\allowbreak and\_\allowbreak obstruction}, \texttt{n3\_\allowbreak pair12\_\allowbreak tight\_\allowbreak frame\_\allowbreak and\_\allowbreak obstruction} (scaled symmetry representatives), and \texttt{theorem2\_\allowbreak and\_\allowbreak theorem4\_\allowbreak rational\_\allowbreak identities}. Compiled with \texttt{warningAsError = true}, zero \texttt{sorry}/\texttt{admit}/\texttt{native\_decide}, and standard axioms $\subseteq \{\texttt{propext}, \texttt{Quot.sound}\}$ audited by \texttt{AuditAxioms.lean}. Does not formalize real analysis, entropy minimization, asymptotics, or probability. \\
 \midrule
-\texttt{verify/\allowbreak check\_tex\_parity.py} & Cell-parsed TeX check &
-Parses Tables~\ref{tab:n3} and \ref{tab:finite_n} and inline constants against \texttt{zero\_float\_summary.json} and \texttt{hp\_summary.json}; verifies zero prohibited dashes, canonical author string, and a single document-class preamble. \\
+\texttt{verify/\allowbreak check\_tex\_parity.py} & Cell-parsed TeX &
+Parses Tables~\ref{tab:n3} and \ref{tab:finite_n} against \texttt{hp\_summary.json}, checks outward interval containment of inline constants against \texttt{zero\_float\_summary.json}, and verifies zero prohibited dashes, canonical author string, and a single document-class preamble. \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -1026,6 +1232,11 @@ P.~Harremoes and F.~Topsoe,
 ``Inequalities between entropy and index of coincidence derived from information diagrams,''
 \emph{IEEE Trans.\ Inf.\ Theory} \textbf{47}, 2944 (2001).
 
+\bibitem{KlappeneckerRotteler2005}
+A.~Klappenecker and M.~Rotteler,
+``Mutually unbiased bases are complex projective 2-designs,''
+in \emph{Proc.\ IEEE Int.\ Symp.\ Inf.\ Theory (ISIT 2005)}, p.~1740 (2005), arXiv:quant-ph/0502031.
+
 \bibitem{WuYuMolmer2009}
 S.~Wu, S.~Yu, and K.~Molmer,
 ``Entropic uncertainty relation for mutually unbiased bases,''
@@ -1035,6 +1246,36 @@ S.~Wu, S.~Yu, and K.~Molmer,
 S.~Brierley and S.~Weigert,
 ``Constructing mutually unbiased bases in dimension six,''
 \emph{Phys.\ Rev.\ A} \textbf{79}, 052316 (2009).
+
+\bibitem{BrierleyWeigertBengtsson2010}
+S.~Brierley, S.~Weigert, and I.~Bengtsson,
+``All mutually unbiased bases in dimensions two to five,''
+\emph{Quantum Inf.\ Comput.} \textbf{10}, 803 (2010), arXiv:0907.4097.
+
+\bibitem{DallArno2014}
+M.~Dall'Arno,
+``Accessible information and informational power of quantum 2-designs,''
+\emph{Phys.\ Rev.\ A} \textbf{90}, 052311 (2014), arXiv:1409.0341.
+
+\bibitem{Riccardi2017}
+A.~Riccardi, C.~Macchiavello, and L.~Maccone,
+``Tight entropic uncertainty relations for systems with dimension three to five,''
+\emph{Phys.\ Rev.\ A} \textbf{95}, 032109 (2017), arXiv:1701.04304.
+
+\bibitem{HaydenLeungShorWinter2004}
+P.~Hayden, D.~Leung, P.~W.~Shor, and A.~Winter,
+``Randomizing quantum states: Constructions and applications,''
+\emph{Commun.\ Math.\ Phys.} \textbf{250}, 371 (2004), arXiv:quant-ph/0307104.
+
+\bibitem{ReebWolf2015}
+D.~Reeb and M.~M.~Wolf,
+``Tight bound on relative entropy by entropy difference,''
+\emph{IEEE Trans.\ Inf.\ Theory} \textbf{61}, 1458 (2015), arXiv:1304.0036.
+
+\bibitem{Adamczak2016}
+R.~Adamczak, R.~Latala, Z.~Puchala, and K.~Zyczkowski,
+``Asymptotic entropic uncertainty relations,''
+\emph{J.\ Math.\ Phys.} \textbf{57}, 032204 (2016), arXiv:1412.7065.
 
 \bibitem{Jones1990}
 K.~R.~W.~Jones,

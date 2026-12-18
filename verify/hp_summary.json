@@ -14,57 +14,63 @@
     "ln2": "0.6931471805599453",
     "basis_3": "0.8239592165010823",
     "K3": "0.02154609987754282",
-    "s_min_4": "0.9704060527839234",
-    "s_min_9": "1.6094379124341",
+    "ln5_mub9": "1.6094379124341",
     "t_table": [
       {
         "t": "0.005",
-        "s_min": "0.693153142609",
-        "diff": "5.962049379e-6",
+        "s_min_candidate": "0.6931531426093",
+        "diff_candidate": "5.962049379e-6",
         "asym_pred": "6.057733087e-6",
-        "ratio_diff_over_asym": "0.9842047"
+        "ratio_diff_over_asym": "0.9842047",
+        "chart_grad_norm": "5.85e-56"
       },
       {
         "t": "0.01",
-        "s_min": "0.693168090432",
-        "diff": "2.090987227e-5",
+        "s_min_candidate": "0.6931680904322",
+        "diff_candidate": "2.090987227e-5",
         "asym_pred": "2.13428191e-5",
-        "ratio_diff_over_asym": "0.97971464"
+        "ratio_diff_over_asym": "0.97971464",
+        "chart_grad_norm": "2.314e-36"
       },
       {
         "t": "0.02",
-        "s_min": "0.693219006678",
-        "diff": "7.182611771e-5",
+        "s_min_candidate": "0.6932190066777",
+        "diff_candidate": "7.182611771e-5",
         "asym_pred": "7.381882337e-5",
-        "ratio_diff_over_asym": "0.97300545"
+        "ratio_diff_over_asym": "0.97300545",
+        "chart_grad_norm": "2.903e-56"
       },
       {
         "t": "0.05",
-        "s_min": "0.693497576407",
-        "diff": "0.0003503958473",
+        "s_min_candidate": "0.6934975764072",
+        "diff_candidate": "0.0003503958473",
         "asym_pred": "0.0003659206949",
-        "ratio_diff_over_asym": "0.95757319"
+        "ratio_diff_over_asym": "0.95757319",
+        "chart_grad_norm": "2.859e-56"
       },
       {
         "t": "0.1",
-        "s_min": "0.69424588464",
-        "diff": "0.00109870408",
+        "s_min_candidate": "0.69424588464",
+        "diff_candidate": "0.00109870408",
         "asym_pred": "0.001174871454",
-        "ratio_diff_over_asym": "0.93516961"
+        "ratio_diff_over_asym": "0.93516961",
+        "chart_grad_norm": "1.916e-56"
       },
       {
         "t": "0.2",
-        "s_min": "0.696294677113",
-        "diff": "0.003147496553",
+        "s_min_candidate": "0.6962946771134",
+        "diff_candidate": "0.003147496553",
         "asym_pred": "0.003544240516",
-        "ratio_diff_over_asym": "0.88805953"
+        "ratio_diff_over_asym": "0.88805953",
+        "chart_grad_norm": "8.325e-57"
       },
       {
         "t": "0.3",
-        "s_min": "0.698487173775",
-        "diff": "0.005339993215",
+        "s_min_candidate": "0.6984871737751",
+        "diff_candidate": "0.005339993215",
         "asym_pred": "0.006454047005",
-        "ratio_diff_over_asym": "0.82738679"
+        "ratio_diff_over_asym": "0.82738679",
+        "chart_grad_norm": "1.348e-49"
       }
     ]
   },
@@ -79,80 +85,80 @@
         "H_N_minus_1": "0.83333333",
         "mub_basis_lb": "0.82395922",
         "mub_width_lb": "-0.0093741168",
-        "haar_max_opt": "1.048130",
-        "haar_min_opt": "0.505269",
-        "haar_width_opt": "0.542860",
-        "beats_mub_upper": false
+        "haar_max_heuristic": "1.048130",
+        "haar_min_heuristic": "0.505269",
+        "haar_width_heuristic": "0.542860",
+        "heuristic_below_mub_lb": false
       },
       {
         "N": 5,
         "H_N_minus_1": "1.2833333",
         "mub_basis_lb": "1.3411983",
         "mub_width_lb": "0.057864927",
-        "haar_max_opt": "1.549474",
-        "haar_min_opt": "0.850268",
-        "haar_width_opt": "0.699206",
-        "beats_mub_upper": false
+        "haar_max_heuristic": "1.549474",
+        "haar_min_heuristic": "0.850268",
+        "haar_width_heuristic": "0.699206",
+        "heuristic_below_mub_lb": false
       },
       {
         "N": 7,
         "H_N_minus_1": "1.5928571",
         "mub_basis_lb": "1.7026714",
         "mub_width_lb": "0.10981424",
-        "haar_max_opt": "1.837505",
-        "haar_min_opt": "1.193046",
-        "haar_width_opt": "0.644459",
-        "beats_mub_upper": false
+        "haar_max_heuristic": "1.837505",
+        "haar_min_heuristic": "1.193046",
+        "haar_width_heuristic": "0.644459",
+        "heuristic_below_mub_lb": false
       },
       {
         "N": 11,
         "H_N_minus_1": "2.0198773",
         "mub_basis_lb": "2.1980707",
         "mub_width_lb": "0.17819332",
-        "haar_max_opt": "2.263509",
-        "haar_min_opt": "1.636547",
-        "haar_width_opt": "0.626962",
-        "beats_mub_upper": false
+        "haar_max_heuristic": "2.263509",
+        "haar_min_heuristic": "1.635408",
+        "haar_width_heuristic": "0.628100",
+        "heuristic_below_mub_lb": false
       },
       {
         "N": 13,
         "H_N_minus_1": "2.1801338",
         "mub_basis_lb": "2.3817387",
         "mub_width_lb": "0.20160493",
-        "haar_max_opt": "2.411461",
-        "haar_min_opt": "1.799846",
-        "haar_width_opt": "0.611615",
-        "beats_mub_upper": false
+        "haar_max_heuristic": "2.411620",
+        "haar_min_heuristic": "1.798415",
+        "haar_width_heuristic": "0.613205",
+        "heuristic_below_mub_lb": false
       },
       {
         "N": 17,
         "H_N_minus_1": "2.4395525",
         "mub_basis_lb": "2.6758126",
         "mub_width_lb": "0.23626008",
-        "haar_max_opt": "2.658430",
-        "haar_min_opt": "2.092092",
-        "haar_width_opt": "0.566338",
-        "beats_mub_upper": true
+        "haar_max_heuristic": "2.666462",
+        "haar_min_heuristic": "2.092091",
+        "haar_width_heuristic": "0.574371",
+        "heuristic_below_mub_lb": true
       },
       {
         "N": 23,
         "H_N_minus_1": "2.7342915",
         "mub_basis_lb": "3.0048486",
         "mub_width_lb": "0.27055711",
-        "haar_max_opt": "2.922756",
-        "haar_min_opt": "2.449800",
-        "haar_width_opt": "0.472956",
-        "beats_mub_upper": true
+        "haar_max_heuristic": "2.933631",
+        "haar_min_heuristic": "2.447326",
+        "haar_width_heuristic": "0.486305",
+        "heuristic_below_mub_lb": true
       },
       {
         "N": 29,
         "H_N_minus_1": "2.9616538",
         "mub_basis_lb": "3.2550526",
         "mub_width_lb": "0.29339884",
-        "haar_max_opt": "3.137390",
-        "haar_min_opt": "2.704820",
-        "haar_width_opt": "0.432570",
-        "beats_mub_upper": true
+        "haar_max_heuristic": "3.151620",
+        "haar_min_heuristic": "2.696495",
+        "haar_width_heuristic": "0.455125",
+        "heuristic_below_mub_lb": true
       }
     ]
   }
