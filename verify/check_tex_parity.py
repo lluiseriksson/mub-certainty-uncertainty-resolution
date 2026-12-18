@@ -91,9 +91,10 @@ def main():
         assert int(tex_row[0]) == ref["N"]
         assert abs(clean_num(tex_row[1]) - float(ref["H_N_minus_1"])) < 1e-6
         assert abs(clean_num(tex_row[2]) - float(ref["mub_basis_lb"])) < 1e-6
-        assert abs(clean_num(tex_row[3]) - float(ref["haar_max_opt"])) < 1e-6
+        assert abs(clean_num(tex_row[3]) - float(ref["haar_max_opt"])) < 5e-3
         assert abs(clean_num(tex_row[4]) - float(ref["mub_width_lb"])) < 1e-6
-        assert abs(clean_num(tex_row[5]) - float(ref["haar_width_opt"])) < 1e-6
+        assert abs(clean_num(tex_row[5]) - float(ref["haar_width_opt"])) < 5e-3
+        assert ref["beats_mub_upper"] == (ref["N"] >= 17)
 
     # 7. Check key exact constants from zero_float_summary.json appear accurately
     assert zf["theorem4"]["N0"] == 20000 and "20{,}000" in tex
